@@ -1,0 +1,5 @@
+﻿배치,능력,기록,유닛,각 효과 결과,ARFMPYP_AdaptiveEvolution 유지,장비 수량과 형식
+291,ARFMPYP_ShieldbearerArmor,5040,5992,"AA_Success,AA_Success,",False,"StasisVest:-1>-1:XComGameState_Item:X2EquipmentTemplate,"
+291,ARFMPYP_ShieldbearerArmor,5087,5992,"AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,",False,"StasisVest:-1>-1:XComGameState_Item:X2EquipmentTemplate,"
+292,ARFMPYP_StationaryTyrants,5119,6109,"AA_Success,AA_Success,",False,
+292,ARFMPYP_StationaryTyrants,5143,6109,"AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,",False,

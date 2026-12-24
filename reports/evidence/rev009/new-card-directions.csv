@@ -1,0 +1,25 @@
+﻿선택,카드,버튼,콜백,먼저 선택 허용,먼저 선택 거절,나중 선택 허용,나중 선택 거절,같은 유닛 조합 수
+168,YMTriParteFortyFive,1,SmartShields,150,39,189,0,0
+169,YMTriParteFortyFive,2,AdaptiveEvolution,150,39,189,0,7
+170,YMTriParteFortyFive,3,HemorrhagicVenom,150,39,189,0,0
+171,YMTriParteFortyFour,1,CorrosiveVenom,150,39,189,0,0
+172,YMTriParteFortyFour,2,FacelessBleed,150,39,189,0,0
+173,YMTriParteFortyFour,3,PurifierBlind,150,39,189,0,0
+174,YMTriParteFortyThree,1,CodiceBlind,150,39,189,0,0
+175,YMTriParteFortyThree,2,CodiceDiscord,150,39,189,0,0
+176,YMTriParteFortyThree,3,CodiceStun,150,39,189,0,0
+177,YMTriParteFortyTwo,1,CivieDetect,150,39,189,0,0
+178,YMTriParteFortyTwo,2,DayRuining,150,39,189,0,27
+179,YMTriParteFortyTwo,3,UltraInstinct,150,39,189,0,34
+180,YMTriParteFortyOne,1,OfficerItems,150,39,189,0,106
+181,YMTriParteFortyOne,2,TrooperItems,150,39,189,0,75
+182,YMTriParteFortyOne,3,MutonItems,150,39,189,0,58
+183,YMTriParteForty,1,ViperDetect,189,0,189,0,22
+184,YMTriParteForty,2,SectoidDetect,189,0,189,0,13
+185,YMTriParteForty,3,FacelessDetect,189,0,189,0,7
+186,YMTriParteThirtyNine,1,KongaTime,189,0,189,0,35
+187,YMTriParteThirtyNine,2,QuixoteRevenge,189,0,189,0,7
+188,YMTriParteThirtyNine,3,RageBait,189,0,189,0,13
+189,YMTriParteThirtyEight,1,OfficerRollout,150,39,189,0,106
+190,YMTriParteThirtyEight,2,PriestRollout,150,39,189,0,29
+191,YMTriParteThirtyEight,3,TrooperRollout,150,39,189,0,75

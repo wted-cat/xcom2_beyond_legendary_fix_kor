@@ -1,0 +1,5 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+125,261,418,0,0,0,3842,Sectoid,ARFMPYP_SectoidPsi,3842,,"0,0","16,46>16,46","False,False",eHit_Success
+125,261,419,0,0,0,3842,Sectoid,ARFMPYP_SectoidTeaParty,3842,,"0,0","16,46>16,46","False,False",eHit_Success
+128,261,16296,0,0,0,4790,Sectoid,ARFMPYP_SectoidTeaParty,4790,,"0,0","16,46>16,46","False,False",eHit_Success
+130,261,16522,0,0,0,5066,Sectoid,ARFMPYP_SectoidPsi,5066,,"0,0","16,46>16,46","False,False",eHit_Success

@@ -1,0 +1,18 @@
+Init: Version: 8917
+[0084.06] X2WOTCCommunityHighlander:   X2WOTCCommunityHighlander -- v1.32.1
+[0084.06] X2WOTCCommunityHighlander:   Core -- v1.32.1
+[0084.06] X2WOTCCommunityHighlander:   Engine -- v1.32.1
+[0084.06] X2WOTCCommunityHighlander:   XComGame -- v1.32.1
+[0084.06] X2WOTCCommunityHighlander:   DLC_2 -- v1.32.1 (27d477)
+[0112.01] Log: Bringing World TLP_Shell_Robots.TheWorld up for play (0) at 2026.12.24-21.22.15
+[0126.75] ScriptLog: BronzeScore:'80000', HighScore:'80000'
+[0126.75] ScriptLog: BronzeScore:'110000', HighScore:'110000'
+[0126.75] ScriptLog: BronzeScore:'100000', HighScore:'100000'
+[0126.75] ScriptLog: BronzeScore:'90000', HighScore:'90000'
+[0129.40] ScriptLog: TEN|READ|True
+[0149.88] ScriptLog: TEN|LOADEDUNIT|ChosenAssassinM3|4087|60.0000|73|3|ARFMDedicationSensation:4187,ARFMDESW_YearningTracker:4198,ARFMCapstoneAzurite:4204,ARFMCapstoneAzurite:4205,ARFMLodestoneDemantoid:4206,ARFMDEAbility_HazmatCleanup:4220,ARFMDESW_ChosenRevengence:4222,ARFMDESW_ChosenRevengence:4223,ARFMDESW_ChosenRevengence:4224,ARFMKeystoneEuclase:4571,ARFMKeystoneEuclase:4574,
+[0149.88] ScriptLog: TEN|LOADEDUNIT|ChosenSniperM3|4235|81.0000|75|3|ARFMDedicationRememberance:4338,ARFMDESW_YearningTracker:4352,ARFMCapstoneTanzanite:4358,ARFMKeystoneCavansite:4359,ARFMDEAbility_HazmatCleanup:4367,ARFMDESW_ChosenRevengence:4368,ARFMDESW_ChosenRevengence:4369,ARFMDESW_ChosenRevengence:4370,
+[0149.88] ScriptLog: TEN|LOADEDUNIT|ChosenWarlockM3|4373|67.0000|74|3|ARFMDedicationPower:4469,ARFMDESW_YearningTracker:4480,ARFMCapstoneZoisite:4487,ARFMKeystoneGahnite:4488,ARFMLodestoneAmethyst:4489,ARFMDEAbility_HazmatCleanup:4502,ARFMDESW_ChosenRevengence:4505,ARFMDESW_ChosenRevengence:4506,ARFMDESW_ChosenRevengence:4507,ARFMDESW_WarlockPsyBooster:4510,
+[0149.88] ScriptLog: TEN|LOADED|311|35|17421|3|True|-1945994411
+[0149.88] ScriptLog: R6|FINISHED|311|1
+[0152.00] Exit: Preparing to exit.

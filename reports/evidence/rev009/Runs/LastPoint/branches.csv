@@ -1,0 +1,5 @@
+﻿순번,배치,회차,병사,기록,행동,결과
+111,80,1,3820,0,AdventSniperTryKillShot,BTS_INVALID
+111,80,1,3820,499,AdventSniperTryKillShot,BTS_RUNNING
+111,80,1,3820,499,AdventSniperTryKillShot,BTS_SUCCESS
+112,81,1,3875,689,AdventSniperTryKillShot,BTS_FAILURE

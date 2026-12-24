@@ -1,0 +1,6 @@
+Init: Version: 8917
+[0006.34] DevDlc: DLC CoarseEnemyAIAndEncounters not included in the ActiveMods list - NOT INSTALLED
+[0006.34] DevDlc: DLC CoarseTurnAudit not included in the ActiveMods list - NOT INSTALLED
+[0011.52] Log: Bringing World XPACK_Shell_Intro.TheWorld up for play (0) at 2026.12.24-20.47.23
+[0014.50] Log: CRASH: Copying Log
+[0014.61] Exit: Exiting.

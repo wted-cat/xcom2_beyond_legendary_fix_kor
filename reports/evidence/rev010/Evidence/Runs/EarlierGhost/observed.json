@@ -1,0 +1,74 @@
+{
+ "environment": true,
+ "begun": 6,
+ "complete": 6,
+ "completed_file": true,
+ "turn_events": 9,
+ "sha256": "29438f8726360e95b130269c94c55e7e792c706e3128dc5892f9915538c5370d",
+ "POWERFRAME": [],
+ "SHIFTDAMAGE": [],
+ "CACHE": [
+  [
+   "270",
+   "AA_Success",
+   "1"
+  ],
+  [
+   "271",
+   "AA_CoolingDown",
+   "0"
+  ],
+  [
+   "272",
+   "AA_NoTargets",
+   "0"
+  ],
+  [
+   "274",
+   "AA_Success",
+   "1"
+  ],
+  [
+   "275",
+   "AA_Success",
+   "1"
+  ]
+ ],
+ "VALID": [
+  [
+   "270",
+   "AA_Success",
+   "AA_Success",
+   "AA_Success"
+  ],
+  [
+   "271",
+   "AA_Success",
+   "AA_Success",
+   "AA_CoolingDown"
+  ],
+  [
+   "272",
+   "AA_Success",
+   "AA_WeaponIncompatible",
+   "AA_Success"
+  ],
+  [
+   "274",
+   "AA_Success",
+   "AA_Success",
+   "AA_Success"
+  ],
+  [
+   "275",
+   "AA_Success",
+   "AA_Success",
+   "AA_Success"
+  ]
+ ],
+ "LANDING": [],
+ "INPUT": [],
+ "INPUTALTERNATE": [],
+ "visual_clear": 1,
+ "warnings": []
+}

@@ -1,0 +1,13 @@
+﻿배치,시점,유닛,병종,조준,기동,탐지,방어구,보조 장비와 수량,영구 효과와 객체 번호
+291,first,5992,AdvShieldBearerM3,75.0000,12.0000,36.0000,3.0000,"StasisVest:-1,","ARFMPYP_ShieldbearerArmor:X2Effect_BonusArmor:6028,ARFMPYP_ShieldbearerArmor:ARFM_Effect_PYPCritImmunity:6029,"
+291,first,6036,AdvTurretM3,75.0000,0.0000,38.0000,3.0000,,
+291,repeat,5992,AdvShieldBearerM3,75.0000,12.0000,36.0000,3.0000,"StasisVest:-1,","ARFMPYP_ShieldbearerArmor:X2Effect_BonusArmor:6028,ARFMPYP_ShieldbearerArmor:ARFM_Effect_PYPCritImmunity:6029,"
+291,repeat,6036,AdvTurretM3,75.0000,0.0000,38.0000,3.0000,,
+292,first,6068,AdvShieldBearerM3,75.0000,12.0000,36.0000,3.0000,"StasisVest:-1,",
+292,first,6109,AdvTurretM3,75.0000,0.0000,42.0000,3.0000,,"ARFMPYP_StationaryTyrants:X2Effect_PersistentStatChange:6138,ARFMPYP_StationaryTyrants:ARFM_Effect_StationaryTyrants:6139,"
+292,repeat,6068,AdvShieldBearerM3,75.0000,12.0000,36.0000,3.0000,"StasisVest:-1,",
+292,repeat,6109,AdvTurretM3,75.0000,0.0000,42.0000,3.0000,,"ARFMPYP_StationaryTyrants:X2Effect_PersistentStatChange:6138,ARFMPYP_StationaryTyrants:ARFM_Effect_StationaryTyrants:6139,"
+293,first,6144,AdvShieldBearerM3,75.0000,12.0000,36.0000,3.0000,"StasisVest:-1,",
+293,first,6185,AdvTurretM3,75.0000,0.0000,38.0000,3.0000,,
+293,repeat,6144,AdvShieldBearerM3,75.0000,12.0000,36.0000,3.0000,"StasisVest:-1,",
+293,repeat,6185,AdvTurretM3,75.0000,0.0000,38.0000,3.0000,,

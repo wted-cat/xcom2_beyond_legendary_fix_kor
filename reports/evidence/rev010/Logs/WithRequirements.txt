@@ -1,0 +1,10 @@
+Init: Version: 8917
+[0008.66] DevDlc: DLC CoarseTurnAudit not included in the ActiveMods list - NOT INSTALLED
+[0013.60] X2WOTCCommunityHighlander:   X2WOTCCommunityHighlander -- v1.32.1
+[0013.60] X2WOTCCommunityHighlander:   Core -- v1.32.1
+[0013.60] X2WOTCCommunityHighlander:   Engine -- v1.32.1
+[0013.60] X2WOTCCommunityHighlander:   XComGame -- v1.32.1
+[0013.60] X2WOTCCommunityHighlander:   DLC_2 -- v1.32.1 (27d477)
+[0020.70] Log: Bringing World XPACK_Shell_Intro.TheWorld up for play (0) at 2026.12.24-21.45.12
+[0028.22] Exit: Preparing to exit.
+[0033.06] Exit: Exiting.

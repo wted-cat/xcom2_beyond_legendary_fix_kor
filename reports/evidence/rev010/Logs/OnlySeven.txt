@@ -1,0 +1,44 @@
+Init: Version: 8917
+[0007.56] DevDlc: DLC CoarseEnemyAIAndEncounters not included in the ActiveMods list - NOT INSTALLED
+[0007.56] DevDlc: DLC CoarseTurnAudit not included in the ActiveMods list - NOT INSTALLED
+[0007.70] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file 'NewPromotionScreenbyDefault'
+[0007.74] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file 'BetterSecondWaveSupport'
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.02] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'NewPromotionScreenbyDefault': Can't find file for package 'NewPromotionScreenbyDefault' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0008.05] Warning: Warning, Failed to load 'BetterSecondWaveSupport': Can't find file for package 'BetterSecondWaveSupport' while loading NULL
+[0012.13] X2WOTCCommunityHighlander:   X2WOTCCommunityHighlander -- v1.32.1
+[0012.13] X2WOTCCommunityHighlander:   Core -- v1.32.1
+[0012.13] X2WOTCCommunityHighlander:   Engine -- v1.32.1
+[0012.13] X2WOTCCommunityHighlander:   XComGame -- v1.32.1
+[0012.13] X2WOTCCommunityHighlander:   DLC_2 -- NOT LOADED - REQUIRED
+[0019.39] Log: Bringing World XPACK_Shell_Intro.TheWorld up for play (0) at 2026.12.24-21.26.14
+[0023.84] Log: CRASH: Copying Log
+[0023.89] Exit: Exiting.

@@ -1,0 +1,11 @@
+{
+ "prior_catalog": 449,
+ "still_catalog": 437,
+ "input": 97,
+ "no_turn_input": 97,
+ "input_only": 97,
+ "routes_without_turn": 2,
+ "other": 12,
+ "new": 23,
+ "current": 585
+}

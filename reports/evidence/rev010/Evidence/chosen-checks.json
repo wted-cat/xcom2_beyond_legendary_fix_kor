@@ -1,0 +1,17 @@
+{
+  "expected": 1728,
+  "native_records": 1728,
+  "missing": [],
+  "duplicates": [],
+  "failed": [],
+  "cover_rows": 108,
+  "cover_failed": [],
+  "cover_observations": {
+    "ARFMDedicationPower/CT_None/0,0": 51,
+    "ARFMDedicationChange/CT_None/0,0": 51,
+    "ARFMDedicationPower/CT_MidLevel/24,24": 3,
+    "ARFMDedicationChange/CT_MidLevel/10,10": 3
+  },
+  "field_loadouts": 6,
+  "fully_owned": 6
+}

@@ -1,0 +1,14 @@
+Init: Version: 8917
+[0083.75] X2WOTCCommunityHighlander:   X2WOTCCommunityHighlander -- v1.32.1
+[0083.75] X2WOTCCommunityHighlander:   Core -- v1.32.1
+[0083.75] X2WOTCCommunityHighlander:   Engine -- v1.32.1
+[0083.75] X2WOTCCommunityHighlander:   XComGame -- v1.32.1
+[0083.75] X2WOTCCommunityHighlander:   DLC_2 -- v1.32.1 (27d477)
+[0110.15] Log: Bringing World TLP_Shell_Robots.TheWorld up for play (0) at 2026.12.24-21.07.31
+[0124.64] ScriptLog: BronzeScore:'80000', HighScore:'80000'
+[0124.64] ScriptLog: BronzeScore:'110000', HighScore:'110000'
+[0124.64] ScriptLog: BronzeScore:'100000', HighScore:'100000'
+[0124.64] ScriptLog: BronzeScore:'90000', HighScore:'90000'
+[0127.34] ScriptLog: TEN|READ|True
+[0137.24] Log: CRASH: Copying Log
+[0137.69] Exit: Exiting.

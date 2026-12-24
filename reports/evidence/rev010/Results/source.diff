@@ -1,0 +1,427 @@
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningCardEffects.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningCardEffects.uc
+@@ -1,8 +1,9 @@
+ class CoarseYearningCardEffects extends Object dependson(CHHelpers);
+ 
+ static function Install(X2AbilityTemplateManager Manager)
+ {
++	ReplaceCardEffect(Manager, 'ARFMDESW_IceColdPassive', class'ARFM_Effect_IceColdPassive', class'X2Effect_CoarseIceCold');
+ 	ReplaceCardEffect(Manager, 'ARFMDESW_ChryssalidSteroids', class'ARFM_Effect_ChryssalidSteroids', class'X2Effect_CoarseChryssalidHits');
+ 	ReplaceCardEffect(Manager, 'ARFMDESW_FacelessJelly', class'ARFM_Effect_FacelessJelly', class'X2Effect_CoarseFacelessCritical');
+ 	ReplaceCardEffect(Manager, 'ARFMDESW_SlipperyStalkers', class'ARFM_Effect_SlipperyStalker', class'X2Effect_CoarseSlipperyStalkers');
+ 	ReplaceCardEffect(Manager, 'ARFMDESW_PriestProtein', class'ARFM_Effect_PriestProtein', class'X2Effect_CoarsePriestPsionics');
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningStatRolls.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningStatRolls.uc
+@@ -40,44 +40,71 @@
+ 	}
+ 	return Calc;
+ }
+ 
+-static function bool RollWithCardBonus(X2AbilityToHitCalc_StatCheck Calc, class<X2AbilityToHitCalc_StatCheck> OriginalClass, XComGameState_Ability Ability, AvailableTarget Target, out AbilityResultContext Result)
++static function int CardModifier(XComGameState_Ability Ability, StateObjectReference TargetRef, class<X2AbilityToHitCalc> ToHitType)
+ {
+-	local XComGameState_Unit Source;
++	local XComGameState_Unit Source, Target;
+ 	local XComGameState_Effect Effect;
+-	local X2AbilityToHitCalc_StatCheck Roll;
+-	local ARFM_Effect_RollAugment Bonus;
++	local X2Effect_Persistent Modifier;
++	local StateObjectReference Ref;
++	local array<ShotModifierInfo> Parts;
++	local ShotModifierInfo Part;
++	local int Total;
+ 
+ 	Source = XComGameState_Unit(`XCOMHISTORY.GetGameStateForObjectID(Ability.OwnerStateObject.ObjectID));
+-	if (Source == none)
++	Target = XComGameState_Unit(`XCOMHISTORY.GetGameStateForObjectID(TargetRef.ObjectID));
++	if (Source == none || Target == none)
+ 	{
+-		return false;
+-	}
+-	Effect = Source.GetUnitAffectedByEffectState(class'ARFM_Effect_RollAugment'.default.EffectName);
+-	if (Effect == none || Effect.bRemoved)
+-	{
+-		return false;
+-	}
+-	switch (Effect.ApplyEffectParameters.EffectRef.SourceTemplateName)
+-	{
+-	case 'ARFMPYP_SectoidPsi':
+-	case 'ARFMPYP_LancerStun':
+-	case 'ARFMPYP_BerserkerRoll':
+-	case 'ARFMPYP_MutonRoll':
+-		break;
+-	default:
+-		return false;
+-	}
+-	Bonus = ARFM_Effect_RollAugment(Effect.GetX2Effect());
+-	if (Bonus == none || Bonus.StatRollBonus == 0)
+-	{
+-		return false;
++		return 0;
+ 	}
+ 
+-	// Highlander includes the effect in its preview. The native roll reads BaseValue separately.
+-	// A private copy keeps the bonus out of other units' rolls and retains the native immunity and tier checks.
+-	Roll = new OriginalClass(Calc);
+-	Roll.BaseValue = Calc.BaseValue + Bonus.StatRollBonus;
+-	Roll.RollForAbilityHit(Ability, Target, Result);
+-	return true;
++	// Only replay the TPY effects omitted by the stat roll. Highlander already shows them in the preview.
++	foreach Source.AffectedByEffects(Ref)
++	{
++		Effect = XComGameState_Effect(`XCOMHISTORY.GetGameStateForObjectID(Ref.ObjectID));
++		if (Effect == none || Effect.bRemoved)
++		{
++			continue;
++		}
++		switch (Effect.ApplyEffectParameters.EffectRef.SourceTemplateName)
++		{
++		case 'ARFMPYP_SectoidPsi':
++		case 'ARFMPYP_LancerStun':
++		case 'ARFMPYP_BerserkerRoll':
++		case 'ARFMPYP_MutonRoll':
++			Modifier = ARFM_Effect_RollAugment(Effect.GetX2Effect());
++			break;
++		case 'ARFMPYP_SectoidTeaParty':
++			Modifier = ARFM_Effect_SectoidTeaParty(Effect.GetX2Effect());
++			break;
++		default:
++			Modifier = none;
++			break;
++		}
++		if (Modifier != none)
++		{
++			Modifier.GetToHitModifiersForStatCheck(Effect, Source, Target, Ability, ToHitType, Parts);
++		}
++	}
++	foreach Target.AffectedByEffects(Ref)
++	{
++		Effect = XComGameState_Effect(`XCOMHISTORY.GetGameStateForObjectID(Ref.ObjectID));
++		if (Effect == none || Effect.bRemoved || Effect.ApplyEffectParameters.EffectRef.SourceTemplateName != 'ARFMDESW_PsychicScreens')
++		{
++			continue;
++		}
++		Modifier = ARFM_Effect_PsychicScreens(Effect.GetX2Effect());
++		if (Modifier != none)
++		{
++			Modifier.GetToHitAsTargetModifiersForStatCheck(Effect, Source, Target, Ability, ToHitType, Parts);
++		}
++	}
++	foreach Parts(Part)
++	{
++		if (Part.ModType == eHit_Success)
++		{
++			Total += Part.Value;
++		}
++	}
++	return Total;
+ }
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningDoctrineRoll.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningDoctrineRoll.uc
+@@ -1,9 +1,37 @@
+ class X2AbilityToHitCalc_CoarseYearningDoctrineRoll extends ARFM_AbilityToHit_BrutalityDoctrine;
++
++var private X2AbilityToHitCalc_StatCheck Original;
+ 
+ function RollForAbilityHit(XComGameState_Ability Ability, AvailableTarget Target, out AbilityResultContext Result)
+ {
+-	if (!class'CoarseYearningStatRolls'.static.RollWithCardBonus(self, class'ARFM_AbilityToHit_BrutalityDoctrine', Ability, Target, Result))
++	local X2AbilityToHitCalc_CoarseYearningDoctrineRoll Roll;
++
++	// The template is shared. Only this invocation may change the hit threshold of each target.
++	Roll = new class'X2AbilityToHitCalc_CoarseYearningDoctrineRoll'(self);
++	Roll.Original = self;
++	Roll.ResolveTargets(Ability, Target, Result);
++}
++
++private function ResolveTargets(XComGameState_Ability Ability, AvailableTarget Target, out AbilityResultContext Result)
++{
++	super.RollForAbilityHit(Ability, Target, Result);
++}
++
++function int GetAttackValue(XComGameState_Ability Ability, StateObjectReference TargetRef)
++{
++	if (Original == none)
+ 	{
+-		super.RollForAbilityHit(Ability, Target, Result);
++		return super.GetAttackValue(Ability, TargetRef);
+ 	}
++	return super.GetAttackValue(Ability, TargetRef) + class'CoarseYearningStatRolls'.static.CardModifier(Ability, TargetRef, Class);
+ }
++
++function int RollForEffectTier(XComGameState_Ability Ability, StateObjectReference TargetRef, bool bMultiTarget)
++{
++	// The degree of a successful effect still uses the original stat ratio.
++	if (Original != none)
++	{
++		return Original.RollForEffectTier(Ability, TargetRef, bMultiTarget);
++	}
++	return super.RollForEffectTier(Ability, TargetRef, bMultiTarget);
++}
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningPanicRoll.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningPanicRoll.uc
+@@ -1,9 +1,37 @@
+ class X2AbilityToHitCalc_CoarseYearningPanicRoll extends X2AbilityToHitCalc_PanicCheck;
++
++var private X2AbilityToHitCalc_StatCheck Original;
+ 
+ function RollForAbilityHit(XComGameState_Ability Ability, AvailableTarget Target, out AbilityResultContext Result)
+ {
+-	if (!class'CoarseYearningStatRolls'.static.RollWithCardBonus(self, class'X2AbilityToHitCalc_PanicCheck', Ability, Target, Result))
++	local X2AbilityToHitCalc_CoarseYearningPanicRoll Roll;
++
++	// The template is shared. Only this invocation may change the hit threshold of each target.
++	Roll = new class'X2AbilityToHitCalc_CoarseYearningPanicRoll'(self);
++	Roll.Original = self;
++	Roll.ResolveTargets(Ability, Target, Result);
++}
++
++private function ResolveTargets(XComGameState_Ability Ability, AvailableTarget Target, out AbilityResultContext Result)
++{
++	super.RollForAbilityHit(Ability, Target, Result);
++}
++
++function int GetAttackValue(XComGameState_Ability Ability, StateObjectReference TargetRef)
++{
++	if (Original == none)
+ 	{
+-		super.RollForAbilityHit(Ability, Target, Result);
++		return super.GetAttackValue(Ability, TargetRef);
+ 	}
++	return super.GetAttackValue(Ability, TargetRef) + class'CoarseYearningStatRolls'.static.CardModifier(Ability, TargetRef, Class);
+ }
++
++function int RollForEffectTier(XComGameState_Ability Ability, StateObjectReference TargetRef, bool bMultiTarget)
++{
++	// The degree of a successful effect still uses the original stat ratio.
++	if (Original != none)
++	{
++		return Original.RollForEffectTier(Ability, TargetRef, bMultiTarget);
++	}
++	return super.RollForEffectTier(Ability, TargetRef, bMultiTarget);
++}
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningUnitRoll.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningUnitRoll.uc
+@@ -1,9 +1,37 @@
+ class X2AbilityToHitCalc_CoarseYearningUnitRoll extends X2AbilityToHitCalc_StatCheck_UnitVsUnit;
++
++var private X2AbilityToHitCalc_StatCheck Original;
+ 
+ function RollForAbilityHit(XComGameState_Ability Ability, AvailableTarget Target, out AbilityResultContext Result)
+ {
+-	if (!class'CoarseYearningStatRolls'.static.RollWithCardBonus(self, class'X2AbilityToHitCalc_StatCheck_UnitVsUnit', Ability, Target, Result))
++	local X2AbilityToHitCalc_CoarseYearningUnitRoll Roll;
++
++	// The template is shared. Only this invocation may change the hit threshold of each target.
++	Roll = new class'X2AbilityToHitCalc_CoarseYearningUnitRoll'(self);
++	Roll.Original = self;
++	Roll.ResolveTargets(Ability, Target, Result);
++}
++
++private function ResolveTargets(XComGameState_Ability Ability, AvailableTarget Target, out AbilityResultContext Result)
++{
++	super.RollForAbilityHit(Ability, Target, Result);
++}
++
++function int GetAttackValue(XComGameState_Ability Ability, StateObjectReference TargetRef)
++{
++	if (Original == none)
+ 	{
+-		super.RollForAbilityHit(Ability, Target, Result);
++		return super.GetAttackValue(Ability, TargetRef);
+ 	}
++	return super.GetAttackValue(Ability, TargetRef) + class'CoarseYearningStatRolls'.static.CardModifier(Ability, TargetRef, Class);
+ }
++
++function int RollForEffectTier(XComGameState_Ability Ability, StateObjectReference TargetRef, bool bMultiTarget)
++{
++	// The degree of a successful effect still uses the original stat ratio.
++	if (Original != none)
++	{
++		return Original.RollForEffectTier(Ability, TargetRef, bMultiTarget);
++	}
++	return super.RollForEffectTier(Ability, TargetRef, bMultiTarget);
++}
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarseEncounters.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarseEncounters.uc
+@@ -220,8 +220,14 @@
+ }
+ 
+ static function PostEncounterCreation(out name EncounterName, out PodSpawnInfo SpawnInfo, int ForceLevel, int AlertLevel, optional XComGameState_BaseObject SourceObject)
+ {
++	ApplyStoryRoster(EncounterName, SpawnInfo, SourceObject);
++	class'X2DLCInfo_CoarsePortalCapture'.static.RestoreMissingStoryUnits(SpawnInfo, SourceObject);
++}
++
++static private function ApplyStoryRoster(name EncounterName, out PodSpawnInfo SpawnInfo, XComGameState_BaseObject SourceObject)
++{
+ 	local XComGameState_MissionSite MissionState;
+ 	local string MissionFamily;
+ 
+ 	// The original plugin matches the generic Forge rule first. Replace its boss slots here.
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarsePortalCapture.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarsePortalCapture.uc
+@@ -6,8 +6,98 @@
+     var array<name> Units;
+ };
+ 
+ var private transient array<PortalRoster> PendingRosters;
++
++struct StoryRoster
++{
++    var XComGameState_MissionSite Site;
++    var array<name> Units;
++};
++
++var private transient array<StoryRoster> PendingStories;
++
++static function PostEncounterCreation(out name EncounterName, out PodSpawnInfo SpawnInfo, int ForceLevel, int AlertLevel, optional XComGameState_BaseObject SourceObject)
++{
++    local StoryRoster Roster;
++    local X2DLCInfo_CoarsePortalCapture Storage;
++
++    Roster.Site = XComGameState_MissionSite(SourceObject);
++    if (Roster.Site == none)
++    {
++        return;
++    }
++    switch (Roster.Site.GeneratedMission.Mission.MissionFamily)
++    {
++        case "GoldenPath1_LW":
++        case "GoldenPath2_LW":
++        case "GoldenPath3_LW":
++        case "GoldenPath4_LW":
++            // Preserve the native draw before the Golden Path plugin overwrites optional slots.
++            Storage = GetStorage();
++            Roster.Units = SpawnInfo.SelectedCharacterTemplateNames;
++            Storage.PendingStories.AddItem(Roster);
++            break;
++    }
++}
++
++static private function bool IsOptionalStoryUnit(name UnitName)
++{
++    switch (UnitName)
++    {
++        case 'AdventCustodian':
++        case 'Mk2_Custodian':
++        case 'ExaltedCustodian':
++        case 'ExaltedCustodian_Grandmaster':
++        case 'DromeDome_Fire':
++        case 'DromeDome_Poison':
++        case 'DromeDome_Cryo':
++        case 'ExaltedPurgeArchbishop':
++        case 'ExaltedPurgePriest':
++        case 'Muton_Prowler':
++            return true;
++    }
++    return false;
++}
++
++static function RestoreMissingStoryUnits(out PodSpawnInfo SpawnInfo, XComGameState_BaseObject SourceObject)
++{
++    local X2DLCInfo_CoarsePortalCapture Storage;
++    local X2CharacterTemplateManager Manager;
++    local int Index, Slot;
++    local name UnitName;
++    local StoryRoster Roster;
++
++    Storage = GetStorage();
++    for (Index = Storage.PendingStories.Length - 1; Index >= 0; --Index)
++    {
++        if (Storage.PendingStories[Index].Site != SourceObject)
++        {
++            continue;
++        }
++        Roster = Storage.PendingStories[Index];
++        Storage.PendingStories.Remove(Index, 1);
++        Manager = class'X2CharacterTemplateManager'.static.GetCharacterTemplateManager();
++        // Work backwards so removing an unavailable extra cannot shift an unprocessed slot.
++        for (Slot = SpawnInfo.SelectedCharacterTemplateNames.Length - 1; Slot >= 0; --Slot)
++        {
++            UnitName = SpawnInfo.SelectedCharacterTemplateNames[Slot];
++            if (!IsOptionalStoryUnit(UnitName) || Manager.FindCharacterTemplate(UnitName) != none)
++            {
++                continue;
++            }
++            if (Slot < Roster.Units.Length && Manager.FindCharacterTemplate(Roster.Units[Slot]) != none)
++            {
++                SpawnInfo.SelectedCharacterTemplateNames[Slot] = Roster.Units[Slot];
++            }
++            else
++            {
++                SpawnInfo.SelectedCharacterTemplateNames.Remove(Slot, 1);
++            }
++        }
++        return;
++    }
++}
+ 
+ static function bool IsFortressPortal(name Bucket)
+ {
+     switch (Bucket)
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseIceCold.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseIceCold.uc
+@@ -0,0 +1,14 @@
++class X2Effect_CoarseIceCold extends ARFM_Effect_IceColdPassive;
++
++function GetToHitModifiers(XComGameState_Effect EffectState, XComGameState_Unit Attacker, XComGameState_Unit Target, XComGameState_Ability AbilityState, class<X2AbilityToHitCalc> ToHitType, bool bMelee, bool bFlanking, bool bIndirectFire, out array<ShotModifierInfo> ShotModifiers)
++{
++	local ShotModifierInfo Modifier;
++
++	if (Attacker != none && Attacker.IsUnitAffectedByEffectName(class'X2StatusEffects'.default.BurningName))
++	{
++		Modifier.ModType = eHit_Success;
++		Modifier.Value = class'ARFM_Effect_IceColdPassive'.default.IceColdAim;
++		Modifier.Reason = FriendlyName;
++		ShotModifiers.AddItem(Modifier);
++	}
++}
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseSlipperyStalkers.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseSlipperyStalkers.uc
+@@ -3,9 +3,9 @@
+ function bool PostAbilityCostPaid(XComGameState_Effect EffectState, XComGameStateContext_Ability Context, XComGameState_Ability Ability, XComGameState_Unit SourceUnit, XComGameState_Item Weapon, XComGameState NewGameState, const array<name> Before, const array<name> ReserveBefore)
+ {
+ 	local XComGameState_Unit Target;
+ 
+-	if (Ability == none || Before.Length == 0 || Ability.GetMyTemplate().Hostility != eHostility_Offensive
++	if (Ability == none || Ability.GetMyTemplate().Hostility != eHostility_Offensive
+ 		|| Context.ResultContext.HitResult != eHit_Crit)
+ 	{
+ 		return false;
+ 	}
+--- rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseZoisite.uc
++++ rev010/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseZoisite.uc
+@@ -3,8 +3,9 @@
+ function bool PostAbilityCostPaid(XComGameState_Effect EffectState, XComGameStateContext_Ability Context, XComGameState_Ability Ability, XComGameState_Unit SourceUnit, XComGameState_Item Weapon, XComGameState NewGameState, const array<name> Before, const array<name> ReserveBefore)
+ {
+ 	local XComGameState_Unit Target;
+ 	local UnitValue Grudge;
++	local DamageResult Hit;
+ 
+ 	if (Ability == none || Ability.GetMyTemplate().Hostility != eHostility_Offensive)
+ 	{
+ 		return false;
+@@ -16,9 +17,21 @@
+ 	}
+ 	Target = XComGameState_Unit(NewGameState.ModifyStateObject(class'XComGameState_Unit', Target.ObjectID));
+ 	if (Context.IsResultContextHit())
+ 	{
+-		Target.ClearUnitValue('ARFMCapstoneZoisite');
++		// The damage callback only pays on input attacks. A reaction or a non-damaging hit must leave the grudge intact.
++		if (Ability.IsAbilityInputTriggered())
++		{
++			foreach Target.DamageResults(Hit)
++			{
++				if (Hit.Context == Context && Hit.SourceEffect.AbilityStateObjectRef.ObjectID == Ability.ObjectID
++					&& (Hit.DamageAmount > 0 || Hit.ShieldHP > 0 || Hit.MitigationAmount > 0))
++				{
++					Target.ClearUnitValue('ARFMCapstoneZoisite');
++					break;
++				}
++			}
++		}
+ 	}
+ 	else
+ 	{
+ 		Target.GetUnitValue('ARFMCapstoneZoisite', Grudge);

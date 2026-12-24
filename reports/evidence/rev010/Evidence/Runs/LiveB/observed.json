@@ -1,0 +1,18 @@
+{
+ "environment": true,
+ "begun": 14,
+ "complete": 14,
+ "completed_file": true,
+ "turn_events": 42,
+ "sha256": "a24942cca14852490a0a13ac14107f94de6b44092cb11ef0a93eb37ee5a421a1",
+ "attacks": [
+  89,
+  82
+ ],
+ "stun": {
+  "확률 미발동": 51,
+  "발동": 13
+ },
+ "visual_clear": 5,
+ "warnings": []
+}

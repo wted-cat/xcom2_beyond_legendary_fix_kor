@@ -1,0 +1,70 @@
+﻿Focus 원시 로그 행,불러오기·최종 등록 확인
+3614,[0006.94] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+3810,[0007.01] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+3893,[0007.05] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4005,[0007.11] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4034,[0007.12] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4254,[0007.24] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4281,[0007.27] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4431,[0007.37] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4580,[0007.43] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4752,[0007.51] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4864,[0007.56] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+4945,[0007.61] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+5166,[0007.71] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+5420,[0007.83] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+5590,[0007.93] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+6254,[0008.28] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+6352,[0008.35] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+6455,[0008.45] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+6506,[0008.52] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+6607,[0008.60] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+7223,[0008.95] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+7415,[0009.13] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+7461,[0009.23] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+7514,[0009.36] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+7652,[0009.61] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+7653,"[0009.61] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+7769,[0009.76] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+7770,"[0009.76] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+8020,[0009.97] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+8021,"[0009.98] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+9600,[0010.52] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+9601,"[0010.52] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+10123,[0011.06] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+10124,"[0011.06] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+10239,[0011.15] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+10240,"[0011.16] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+11137,[0011.65] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+11138,"[0011.66] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+11611,[0012.25] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+11612,"[0012.25] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+11851,[0012.49] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+11852,"[0012.50] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+11925,[0012.63] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+11926,"[0012.63] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+12167,[0012.96] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+12168,"[0012.96] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+12169,"[0012.96] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=ARFMAdvOutrider_RedFirstActionSelector, NodeType=Selector,      Child[0]=DoIfFlankedMove,      Child[1]=TryMarkTargetOption,      Child[2]=TryMeleeAttackPriorityTarget,      Child[2]=SelectMove_JobOrDefensive,      Child[3]=TryMoveThenGrenade,      Child[4]=TryBayonet,      Child[5]=TryShootOrReloadOrOverwatch,      Child[6]=HuntEnemyWithCover)"
+12170,"[0012.96] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=FindGrappleDestinationTowardTorching, NodeType=Sequence, Child[0]=ResetDestinationSearch, Child[1]=RestrictToAbilityRange-HunterGrapple, Child[2]=RestrictToPotentialTargetRange-AdvPurifierFlamethrower, Child[2]=UseDashMovement, Child[3]=OverrideIdealRange-6, Child[4]=FindRestrictedDestination-MWP_ARFMGrappleFlank)"
+12547,[0013.31] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+12548,"[0013.31] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+12549,"[0013.31] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=ARFMAdvOutrider_RedFirstActionSelector, NodeType=Selector,      Child[0]=DoIfFlankedMove,      Child[1]=TryMarkTargetOption,      Child[2]=TryMeleeAttackPriorityTarget,      Child[2]=SelectMove_JobOrDefensive,      Child[3]=TryMoveThenGrenade,      Child[4]=TryBayonet,      Child[5]=TryShootOrReloadOrOverwatch,      Child[6]=HuntEnemyWithCover)"
+12550,"[0013.31] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=FindGrappleDestinationTowardTorching, NodeType=Sequence, Child[0]=ResetDestinationSearch, Child[1]=RestrictToAbilityRange-HunterGrapple, Child[2]=RestrictToPotentialTargetRange-AdvPurifierFlamethrower, Child[2]=UseDashMovement, Child[3]=OverrideIdealRange-6, Child[4]=FindRestrictedDestination-MWP_ARFMGrappleFlank)"
+12884,[0013.78] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+12885,"[0013.78] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+12886,"[0013.78] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=ARFMAdvOutrider_RedFirstActionSelector, NodeType=Selector,      Child[0]=DoIfFlankedMove,      Child[1]=TryMarkTargetOption,      Child[2]=TryMeleeAttackPriorityTarget,      Child[2]=SelectMove_JobOrDefensive,      Child[3]=TryMoveThenGrenade,      Child[4]=TryBayonet,      Child[5]=TryShootOrReloadOrOverwatch,      Child[6]=HuntEnemyWithCover)"
+12887,"[0013.78] Error: Redscreen: ImportText (Behaviors): Duplicate key index in: (BehaviorName=FindGrappleDestinationTowardTorching, NodeType=Sequence, Child[0]=ResetDestinationSearch, Child[1]=RestrictToAbilityRange-HunterGrapple, Child[2]=RestrictToPotentialTargetRange-AdvPurifierFlamethrower, Child[2]=UseDashMovement, Child[3]=OverrideIdealRange-6, Child[4]=FindRestrictedDestination-MWP_ARFMGrappleFlank)"
+13322,[0015.65] Error: Redscreen: ImportText (Behaviors): Missing value for property '\\'
+29942,[0111.71] Warning: Redscreen: No delegate defined for Condition: ShouldReload 
+32085,[0137.83] Warning: Redscreen: No delegate defined for Condition: ShouldReload 
+34190,[0142.99] Warning: No delegate defined for Condition: ShouldReload 
+34644,[0142.99] Warning: No delegate defined for Condition: ShouldReload 
+109960,[0180.16] ScriptLog: R8|NODEDEF|ShouldReload|SmartOverwatchAllCondition|
+109970,"[0180.16] ScriptLog: R8|NODEDEF|ConsiderReload|Sequence|NotLastActionPoint,ShouldReload,SelectAbility-Reload,"
+109971,"[0180.16] ScriptLog: R8|NODEDEF|SmartOverwatchAll|Selector|ConsiderReload,SelectAbility-SteadyWeapon,SelectAbility-Stock_LW_Bsc_Ability,SelectAbility-Stock_LW_Adv_Ability,SelectAbility-Stock_LW_Sup_Ability,SelectAbility-SniperRifleOverwatch,SelectAbility-SnapShotOverwatch,SelectAbility-PistolOverwatch,SelectAbility-Overwatch,SelectAbility-IRI_Rider_Intercept,SelectAbility-IRI_TemplarShield,SelectAbility-OneForAll,SelectAbility-HunkerDown,"
+111391,"[0180.17] ScriptLog: R8|NODEDEF|TPYChosenSpecials|Selector|TryGrenade,TPYDuplicateUnit,TryScythingClaws,TPYChosenCommand,TPYBlindingGloryOptions,TPYChosenTeleportAggressive,TPYChosenTeleportDefensive,"
+111417,"[0180.17] ScriptLog: R8|NODEDEF|ARFMAdvOutrider_RedFirstActionSelector|Selector|DoIfFlankedMove,TryMarkTargetOption,TryMeleeAttackPriorityTarget,SelectMove_JobOrDefensive,TryMoveThenGrenade,CoarseOutriderTryEquippedMelee,TryShootOrReloadOrOverwatch,HuntEnemyWithCover,"
+111418,"[0180.17] ScriptLog: R8|NODEDEF|FindGrappleDestinationTowardTorching|Sequence|ResetDestinationSearch,RestrictToAbilityRange-HunterGrapple,RestrictToPotentialTargetRange-AdvPurifierFlamethrower,UseDashMovement,OverrideIdealRange-6,FindRestrictedDestination-MWP_ARFMGrappleFlank,"
+111530,"[0180.17] ScriptLog: R8|NODEDEF|VisibleSpectreBranch|Sequence|NotAffectedByVanish,CoarseVisibleSpectreSelector,"
+111532,"[0180.17] ScriptLog: R8|NODEDEF|CoarseTryGhostSignal|Sequence|IsAbilityAvailable-ARFMPYP_GhostSignal,SetTargetStack-ARFMPYP_GhostSignal,GenericSelectTargetRandomly,HasValidTarget-ARFMPYP_GhostSignal,SelectAbility-ARFMPYP_GhostSignal,"

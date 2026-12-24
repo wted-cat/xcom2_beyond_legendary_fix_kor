@@ -1,0 +1,16 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+68,261,420,0,0,0,3806,Sectoid,ARFMPYP_SectoidPsi,3806,,"0,0","9,12>9,12","False,False",eHit_Success
+71,253,2366,1,1,16,4663,Faceless,ScythingClaws,0,"4577,2157,","2,0","14,18>14,18","False,False",eHit_Success
+72,251,2495,0,0,0,4836,Sectoid,ARFMPYP_SectoidPsi,4836,,"0,0","9,12>9,12","False,False",eHit_Success
+72,251,2598,0,0,0,5003,Muton,ARFMPYP_BrutalistMuton,5003,,"0,0","14,20>14,20","False,False",eHit_Success
+72,251,2621,0,0,0,5065,AdvTrooperM3,ARFMPYP_TrooperAim,5065,,"0,0","14,19>14,19","False,False",eHit_Success
+72,251,2658,1,0,0,4836,Sectoid,ARFMPYP_SectoidPsi,4836,,"0,0","8,11>8,11","False,False",eHit_Success
+72,251,2663,1,0,0,5003,Muton,ARFMPYP_BrutalistMuton,5003,,"0,0","14,20>14,20","False,False",eHit_Success
+72,251,2664,1,0,0,5065,AdvTrooperM3,ARFMPYP_TrooperAim,5065,,"0,0","14,19>14,19","False,False",eHit_Success
+72,251,2984,1,1,16,4969,Faceless,ScythingClaws,0,"4879,2150,","3,0","14,18>14,18","False,False",eHit_Success
+73,252,3130,0,0,0,5151,Sectoid,ARFMPYP_SectoidPsi,5151,,"0,0","19,16>19,16","False,False",eHit_Success
+73,252,3222,0,0,0,5318,Muton,ARFMPYP_BrutalistMuton,5318,,"0,0","22,21>22,21","False,False",eHit_Success
+73,252,3238,0,0,0,5380,AdvTrooperM3,ARFMPYP_TrooperAim,5380,,"0,0","26,16>26,16","False,False",eHit_Success
+73,252,3269,1,0,0,5151,Sectoid,ARFMPYP_SectoidPsi,5151,,"0,0","18,15>18,15","False,False",eHit_Success
+73,252,3274,1,0,0,5318,Muton,ARFMPYP_BrutalistMuton,5318,,"0,0","22,21>22,21","False,False",eHit_Success
+73,252,3275,1,0,0,5380,AdvTrooperM3,ARFMPYP_TrooperAim,5380,,"0,0","26,16>26,16","False,False",eHit_Success

@@ -1,0 +1,8 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+94,270,960,1,1,16,4171,SpectreM2,StandardMove,0,,"2,0","11,8>23,6","False,False",eHit_Success
+95,271,1256,1,1,16,4291,SpectreM2,StandardShot,2192,,"2,0","10,11>10,11","False,False",eHit_Crit
+96,272,1534,1,1,16,4404,SpectreM2,Vanish,4404,,"2,1","9,10>9,10","False,False",eHit_Success
+96,272,1546,1,1,16,4404,SpectreM2,StandardMove,0,,"1,0","9,10>14,9","False,False",eHit_Success
+97,273,1838,1,1,16,4462,SpectreM2,StandardShot,2192,,"2,0","10,11>10,11","False,False",eHit_Success
+98,274,2172,1,1,16,4582,SpectreM2,StandardShot,2150,,"2,0","9,10>9,10","False,False",eHit_Success
+99,275,2475,1,1,16,4685,SpectreM2,ARFMPYP_GhostSignal,4732,,"2,0","10,11>10,11","False,False",eHit_Success

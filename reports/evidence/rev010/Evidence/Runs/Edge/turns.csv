@@ -1,0 +1,27 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+141,83,927,1,1,16,3982,AdvRaptorM3,StandardShot,2157,,"1,0","13,6>13,6","False,False",eHit_Success
+142,83,1147,1,1,16,4045,AdvRaptorM3,RaptorPsiStrike,2164,,"1,0","12,5>12,5","False,False",eHit_Success
+143,83,1375,1,1,16,4107,AdvRaptorM3,StandardMove,0,,"1,0","13,7>11,13","False,False",eHit_Success
+144,175,1572,1,1,16,4166,AdvPriestM3,StandardShot,2150,,"2,0","12,5>12,5","False,False",eHit_Success
+145,178,1809,1,1,16,4235,AdvPriestM3,StandardShot,2150,,"2,0","13,6>13,6","False,False",eHit_Success
+146,92,2029,1,1,16,4302,AHWChryssalidMagna,AHWMagnaSlash,2150,,"2,0","12,5>12,5","False,False",eHit_Crit
+147,197,7814,1,1,16,4414,ChosenAssassinM3,TPYChosenCommand,4045,,"2,2","17,7>17,7","False,False",eHit_Success
+147,197,7817,1,1,16,4414,ChosenAssassinM3,AssassinSlash_LW,2164,,"2,1","17,7>17,7","False,False",eHit_Success
+147,197,7826,1,1,16,4414,ChosenAssassinM3,ARFMKeystoneEuclase,4414,,"1,1","17,7>17,7","False,False",eHit_Success
+147,197,7828,1,1,16,4414,ChosenAssassinM3,BloodThirst_LW,4414,,"1,1","17,7>17,7","False,False",eHit_Success
+147,197,7830,1,1,16,4414,ChosenAssassinM3,StandardShot,2150,,"1,0","17,7>17,7","False,False",eHit_Crit
+147,197,7846,1,1,16,4560,ChosenSniperM3,TrackingShot_LW,2185,,"2,2","8,3>8,3","False,False",eHit_Success
+147,197,7855,1,1,16,4560,ChosenSniperM3,ARFMLodestoneAdamite,2185,,"2,2","8,3>8,3","False,False",eHit_Success
+147,197,7858,1,1,16,4560,ChosenSniperM3,ThrowGrenade,0,"2185,2178,2192,2213,2206,","2,2","8,3>8,3","False,False",eHit_Success
+147,197,7867,1,1,16,4560,ChosenSniperM3,TPYDuplicateUnit,3982,,"2,1","8,3>8,3","False,False",eHit_Success
+147,197,7902,1,1,16,4560,ChosenSniperM3,HunterRifleShot,2150,,"1,0","8,3>8,3","False,False",eHit_Crit
+147,197,7915,1,1,16,4698,ChosenWarlockM3,ChosenSummonFollowers,4698,,"2,2","17,10>17,10","False,False",eHit_Success
+147,197,7981,1,1,16,4698,ChosenWarlockM3,ShieldAllyM3,4942,,"2,2","17,10>17,10","False,False",eHit_Success
+147,197,7991,1,1,16,4698,ChosenWarlockM3,StandardMove,0,,"2,1","16,12>14,10","False,False",eHit_Success
+147,197,7992,1,1,16,4698,ChosenWarlockM3,StandardShot,2150,,"1,0","14,10>14,10","False,False",eHit_Crit
+151,11,15167,1,1,16,6731,AHWAltar,AHWOutsiderTeleport,0,,"3,2","17,8>30,12","False,False",eHit_Success
+151,11,15179,1,1,16,6731,AHWAltar,AHWOutsiderTeleport,0,,"2,1","30,12>32,20","False,False",eHit_Success
+151,11,15181,1,1,16,6731,AHWAltar,AHWAltarCharge,6731,,"1,0","32,20>32,20","False,True",eHit_Success
+152,14,15742,1,1,16,6833,AHWAltar,StandardMove,0,,"3,2","17,8>19,10","False,False",eHit_Success
+153,15,16733,1,1,16,7014,AHWAltar,StandardMove,0,,"3,2","17,8>19,10","False,False",eHit_Success
+153,15,16744,1,1,16,7069,AdvTrooperM1,StandardMove,0,,"2,1","17,9>24,9","False,False",eHit_Success

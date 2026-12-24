@@ -1,0 +1,153 @@
+{
+ "roots": {
+  "CoarseSelectFinishingShotTarget": [
+   "SetTargetStack-StandardShot",
+   "CoarseEvaluateFinishingShotTargets",
+   "HasValidTarget-StandardShot",
+   "SetBestTargetAsCurrentTarget-StandardShot",
+   "CoarseFinishingShotChance",
+   "TargetIsVulnerable"
+  ],
+  "CoarseScoreFinishingShot": [
+   "CoarseFinishingShotChance",
+   "TargetIsVulnerable",
+   "GenericTargetEvaluations",
+   "UpdateBestTarget"
+  ],
+  "TargetIsVulnerable": [
+   "TargetIsKillable",
+   "TargetHasLowHP"
+  ],
+  "FlushRoot": [
+   "TPYForcedRelocateMeleeSteps",
+   "TPYForcedRelocateNotBurning",
+   "HighCoverFallback",
+   "FallBackUnsafe",
+   "FallBackLowerCoverUnsafe",
+   "MoveDefensiveUnsafe"
+  ],
+  "TPYChosenWarlockFlush": [
+   "TPYIsChosenWarlock",
+   "WarlockReaction"
+  ],
+  "TPY_MutonShouldShootFirstAction": [
+   "CoarseIsBashar",
+   "TPY_HighAimShot",
+   "ShootIfAvailable"
+  ],
+  "Panicked_FirstAction_Selector": [
+   "PanickedAction",
+   "SkipMove"
+  ],
+  "Panicked_LastAction_Selector": [
+   "PanickedAction",
+   "SkipMove"
+  ],
+  "TPYChosenSpecials": [
+   "TryGrenade",
+   "TPYDuplicateUnit",
+   "TryScythingClaws",
+   "TPYChosenCommand",
+   "TPYBlindingGloryOptions",
+   "TPYChosenTeleportAggressive",
+   "TPYChosenTeleportDefensive"
+  ],
+  "ARFMAdvOutrider_RedFirstActionSelector": [
+   "DoIfFlankedMove",
+   "TryMarkTargetOption",
+   "TryMeleeAttackPriorityTarget",
+   "SelectMove_JobOrDefensive",
+   "TryMoveThenGrenade",
+   "CoarseOutriderTryEquippedMelee",
+   "TryShootOrReloadOrOverwatch",
+   "HuntEnemyWithCover"
+  ],
+  "EvaluatePotentialNightmareTarget": [
+   "SetNextTarget",
+   "TargetScoreClosestIfInRange",
+   "AvoidBoundAndPanickedTargets",
+   "TargetScoreCivilian",
+   "SSCustomMeleeTargetScore",
+   "CoarseScoreSuppressorIfPresent",
+   "SSScoreForOverwatchTargets",
+   "UpdateBestTarget"
+  ],
+  "TryStasis": [
+   "IsAbilityAvailable-Stasis",
+   "NotLastEnemy",
+   "SelectTargetForStasis",
+   "SelectAbility-Stasis"
+  ]
+ },
+ "finisher": [
+  30,
+  5,
+  2
+ ],
+ "bashar": [
+  504,
+  21
+ ],
+ "democracy": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   2,
+   0
+  ],
+  [
+   1,
+   0,
+   26
+  ],
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   2,
+   0,
+   26
+  ],
+  [
+   2,
+   1,
+   27
+  ],
+  [
+   2,
+   2,
+   0
+  ],
+  [
+   3,
+   0,
+   26
+  ],
+  [
+   3,
+   1,
+   27
+  ],
+  [
+   3,
+   2,
+   28
+  ]
+ ]
+}

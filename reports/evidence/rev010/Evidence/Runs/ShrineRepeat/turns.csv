@@ -1,0 +1,15 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+,,707,1,1,16,3817,AHWAltar,AHWAltarCharge,3817,,"3,0","8,49>8,49","False,True",eHit_Success
+,,757,1,1,16,3874,AdvTrooperM1,StandardMove,0,,"2,1","41,16>39,14","False,False",eHit_Success
+,,758,1,1,16,3874,AdvTrooperM1,StandardShot,3679,,"1,0","39,14>39,14","False,False",eHit_Success
+,,945,2,2,16,3817,AHWAltar,StandardMove,0,,"3,2","8,49>10,47","True,True",eHit_Success
+,,956,2,2,16,3874,AdvTrooperM1,StandardShot,3595,,"2,0","41,17>41,17","False,False",eHit_Success
+,,1213,3,3,16,3817,AHWAltar,StandardMove,0,,"3,2","10,47>11,46","True,True",eHit_Success
+,,1234,3,3,16,3874,AdvTrooperM1,StandardMove,0,,"2,1","48,15>50,13","False,False",eHit_Success
+,,1235,3,3,16,3874,AdvTrooperM1,StandardShot,3539,,"1,0","50,13>50,13","False,False",eHit_Success
+,,1530,4,4,16,3817,AHWAltar,StandardMove,0,,"3,2","11,46>15,46","True,True",eHit_Success
+,,1541,4,4,16,3874,AdvTrooperM1,Reload,3874,,"2,1","49,16>49,16","False,False",eHit_Success
+,,1542,4,4,16,3874,AdvTrooperM1,StandardShot,3539,,"1,0","49,16>49,16","False,False",eHit_Graze
+,,1845,5,5,16,3817,AHWAltar,StandardMove,0,,"3,2","15,46>17,44","True,True",eHit_Success
+,,1867,5,5,16,3874,AdvTrooperM1,StandardMove,0,,"2,1","52,15>50,13","False,False",eHit_Success
+,,1868,5,5,16,3874,AdvTrooperM1,StandardShot,3567,,"1,0","50,13>50,13","False,False",eHit_Success

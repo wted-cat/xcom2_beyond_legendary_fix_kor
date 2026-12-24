@@ -1,0 +1,13 @@
+﻿모드,설치 ID,파일,행,설정
+LongWarOfTheChosen,2663990965,Config\XComAI.ini,8,"+NewBehaviors=(BehaviorName=Panicked_FirstAction_Selector, NodeType=Selector, Child[0]=PanickedAction, Child[1]=SkipMove)"
+LongWarOfTheChosen,2663990965,Config\XComAI.ini,9,"+NewBehaviors=(BehaviorName=Panicked_LastAction_Selector, NodeType=Selector, Child[0]=PanickedAction, Child[1]=SkipMove)"
+LongWarOfTheChosen,2663990965,Config\XComAI.ini,657,"-Behaviors=(BehaviorName=Panicked_FirstAction_Selector, NodeType=Selector, \\"
+LongWarOfTheChosen,2663990965,Config\XComAI.ini,662,"-Behaviors=(BehaviorName=Panicked_LastAction_Selector, NodeType=Selector, \\"
+LongWarOfTheChosen,2663990965,Config\XComAI.ini,672,"+Behaviors=(BehaviorName=Panicked_FirstAction_Selector, NodeType=Selector, Child[0]=PanickedAction, Child[1]=SkipMove)"
+LongWarOfTheChosen,2663990965,Config\XComAI.ini,673,"+Behaviors=(BehaviorName=Panicked_LastAction_Selector, NodeType=Selector, Child[0]=PanickedAction, Child[1]=SkipMove)"
+ARFMDarkEvents,2795578857,Config\XComAI.ini,46,"+OverrideBehaviors=(UpdatedBehavior=(BehaviorName = TPYChosenWarlockFlush, NodeType = Sequence, Child[0]=TPYChosenWarlockFlush, Child[1]=WarlockReaction), ModName=ReshiBeyondLegendaryConfigs, Priority=100)"
+ARFMDarkEvents,2795578857,Config\XComAI.ini,80,"+Behaviors=(BehaviorName=TPYChosenSpecials, NodeType=Selector, Child[0]=TryGrenade, Child[1]=TPYDuplicateUnit, Child[2]=TryScythingClaws, Child[3]=TPYChosenCommand, Child[4]=TPYBlindingGloryOptions, Child[5]=TPYChosenTeleportAggressive, Child[5]=TPYChosenTeleportDefensive)"
+ARFMDarkEvents,2795578857,Config\XComAI.ini,133,"+Behaviors=(BehaviorName=TPYChosenWarlockFlush, NodeType=Sequence, Child[0]=TryPsiMindControl)"
+ARFMDarkEvents,2795578857,Config\XComAI.ini,234,"+Behaviors=(BehaviorName=TPY_HighAimShot, NodeType=StatCondition, Param[0]=TopHitChance, Param[1]="">"", Param[2]=""70"")"
+ARFMAdventPack,3512490242,Config\XComAI.ini,53,"+Behaviors=(BehaviorName=ARFMAdvOutrider_RedFirstActionSelector, NodeType=Selector, \\"
+AHarderWarAbsurdAliens,3555944655,Config\XComAI.ini,1047,"+Behaviors=(BehaviorName=EvaluatePotentialNightmareTarget, NodeType=Sequence, Child[0]=SetNextTarget, Child[1]=TargetScoreClosestIfInRange, Child[2]=AvoidBoundAndPanickedTargets, Child[3]=TargetScoreCivilian, Child[4]=SSCustomMeleeTargetScore, Child[5]=PrioritizeSuppressorUnits, Child[6]=ScoreForOverwatchTargets, Child[7]=UpdateBestTarget)"

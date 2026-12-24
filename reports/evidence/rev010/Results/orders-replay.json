@@ -1,0 +1,39 @@
+{
+ "permutations": 36288,
+ "bad": 0,
+ "unitPairs": 3826,
+ "pairs": 1375,
+ "equipmentOrSkillsMismatch": [],
+ "orderOnly": [
+  [
+   "213",
+   "Soldier",
+   "57",
+   "64",
+   "PYPDroneOverlordsUnlock",
+   "PYPExecutionUnlock",
+   "True",
+   "True",
+   "True",
+   "True",
+   "True",
+   "True",
+   "False"
+  ],
+  [
+   "213",
+   "Soldier",
+   "57",
+   "65",
+   "PYPDroneOverlordsUnlock",
+   "PYPMarkedForDeathUnlock",
+   "True",
+   "True",
+   "True",
+   "True",
+   "True",
+   "True",
+   "False"
+  ]
+ ]
+}

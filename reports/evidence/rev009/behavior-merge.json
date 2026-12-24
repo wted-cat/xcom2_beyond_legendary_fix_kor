@@ -1,0 +1,114 @@
+{
+ "source": "Focus",
+ "results": {
+  "TPYChosenSpecials": {
+   "declared": [
+    "TryGrenade",
+    "TPYDuplicateUnit",
+    "TryScythingClaws",
+    "TPYChosenCommand",
+    "TPYBlindingGloryOptions",
+    "TPYChosenTeleportAggressive",
+    "TPYChosenTeleportDefensive"
+   ],
+   "actual": [
+    "TryGrenade",
+    "TPYDuplicateUnit",
+    "TryScythingClaws",
+    "TPYChosenCommand",
+    "TPYBlindingGloryOptions",
+    "TPYChosenTeleportAggressive",
+    "TPYChosenTeleportDefensive"
+   ],
+   "contiguous": true,
+   "matched": true
+  },
+  "ARFMAdvOutrider_RedFirstActionSelector": {
+   "declared": [
+    "DoIfFlankedMove",
+    "TryMarkTargetOption",
+    "TryMeleeAttackPriorityTarget",
+    "SelectMove_JobOrDefensive",
+    "TryMoveThenGrenade",
+    "CoarseOutriderTryEquippedMelee",
+    "TryShootOrReloadOrOverwatch",
+    "HuntEnemyWithCover"
+   ],
+   "actual": [
+    "DoIfFlankedMove",
+    "TryMarkTargetOption",
+    "TryMeleeAttackPriorityTarget",
+    "SelectMove_JobOrDefensive",
+    "TryMoveThenGrenade",
+    "CoarseOutriderTryEquippedMelee",
+    "TryShootOrReloadOrOverwatch",
+    "HuntEnemyWithCover"
+   ],
+   "contiguous": true,
+   "matched": true
+  },
+  "FindGrappleDestinationTowardTorching": {
+   "declared": [
+    "ResetDestinationSearch",
+    "RestrictToAbilityRange-HunterGrapple",
+    "RestrictToPotentialTargetRange-AdvPurifierFlamethrower",
+    "UseDashMovement",
+    "OverrideIdealRange-6",
+    "FindRestrictedDestination-MWP_ARFMGrappleFlank"
+   ],
+   "actual": [
+    "ResetDestinationSearch",
+    "RestrictToAbilityRange-HunterGrapple",
+    "RestrictToPotentialTargetRange-AdvPurifierFlamethrower",
+    "UseDashMovement",
+    "OverrideIdealRange-6",
+    "FindRestrictedDestination-MWP_ARFMGrappleFlank"
+   ],
+   "contiguous": true,
+   "matched": true
+  },
+  "VisibleSpectreBranch": {
+   "declared": [
+    "NotAffectedByVanish",
+    "CoarseVisibleSpectreSelector"
+   ],
+   "actual": [
+    "NotAffectedByVanish",
+    "CoarseVisibleSpectreSelector"
+   ],
+   "contiguous": true,
+   "matched": true
+  },
+  "CoarseTryGhostSignal": {
+   "declared": [
+    "IsAbilityAvailable-ARFMPYP_GhostSignal",
+    "SetTargetStack-ARFMPYP_GhostSignal",
+    "GenericSelectTargetRandomly",
+    "HasValidTarget-ARFMPYP_GhostSignal",
+    "SelectAbility-ARFMPYP_GhostSignal"
+   ],
+   "actual": [
+    "IsAbilityAvailable-ARFMPYP_GhostSignal",
+    "SetTargetStack-ARFMPYP_GhostSignal",
+    "GenericSelectTargetRandomly",
+    "HasValidTarget-ARFMPYP_GhostSignal",
+    "SelectAbility-ARFMPYP_GhostSignal"
+   ],
+   "contiguous": true,
+   "matched": true
+  }
+ },
+ "incoming": {
+  "ShouldReload": [
+   "considerreload"
+  ],
+  "ConsiderReload": [
+   "smartoverwatchall"
+  ],
+  "SmartOverwatchAll": []
+ },
+ "config_warnings": {
+  "Missing value for property '\\\\'": 38,
+  "Duplicate key index": 19
+ }
+}

@@ -1,0 +1,193 @@
+﻿시험 ID,카드,버튼,원문명,설명,원본 호출,기대 호출,태그,원본 시작 월,원본 종료 월,시험 시작 월,시험 종료 월,원문 일치
+0,YMTriParteThirtySeven,1,Democracy Protects,"While the number of friendly living units exceeds the number of visible XCOM, Organic ADVENT gain a chance to survive a fatal attack.",DemocracyProtects,DemocracyProtects,ARFMPYP_DemocracyProtects,6,0,6,0,True
+1,YMTriParteThirtySeven,2,Democractic Liberators,"While the number of friendly living units exceeds the number of visible XCOM, Organic Aliens gain an additional action point.",DemocracyLiberates,DemocracyLiberates,ARFMPYP_DemocracyLiberates,6,0,6,0,True
+2,YMTriParteThirtySeven,3,Democracy Unifies All,"While the number of friendly living units exceeds the number of visible XCOM, Mind Control abilities become guaranteed successes against XCOM.",DemocracyUnifies,DemocracyUnifies,ARFMPYP_DemocracyUnifies,6,0,6,0,True
+3,YMTriParteThirtySix,1,Pinpoint Accuracy,ADVENT Officers and some ADVENT Elites gain guaranteed critical attacks against flanked targets.,Pinpoint,Pinpoint,ARFMPYP_Pinpoint,3,0,3,0,True
+4,YMTriParteThirtySix,2,Stubborn As A Mule,Mutons and berserkers will cleanse themselves of some harmful status effects after taking damage.,StubbornMule,StubbornMule,ARFMPYP_StubbornMule,3,0,3,0,True
+5,YMTriParteThirtySix,3,Slicker Than Oil,Spectres become more much difficult to hit with non-melee attacks.,SlickerThanOil,SlickerThanOil,ARFMPYP_SlickerThanOil,3,0,3,0,True
+6,YMTriParteThirtyFive,1,Tougher Than A Brick Outhouse,Shieldbearers gain bonus armor and critical hit immunity.,ShieldbearerArmor,ShieldbearerArmor,ARFMPYP_ShieldbearerArmor,3,0,3,0,True
+7,YMTriParteThirtyFive,2,The Sectoid Needs No Pants,Sectoids gain Fortress Immunities.,SectoidFortress,SectoidFortress,ARFMPYP_SectoidFortress,3,0,3,0,True
+8,YMTriParteThirtyFive,3,Stationary Tyrants,"ADVENT Turrets gain increased detection radius, hack resistance, and ignore cover bonuses and target defense.",StationaryTyrants,StationaryTyrants,ARFMPYP_StationaryTyrants,3,0,3,0,True
+9,YMTriParteThirtyFour,1,Prima Mentalis,ADVENT Captains gain access to psionic powers.,PsiCaptains,PsiCaptains,ARFMPYP_PsiCaptains,4,0,4,0,True
+10,YMTriParteThirtyFour,2,Tyranny In Motion,ADVENT Stunlancers gain access to psionic powers.,PsiLancers,PsiLancers,ARFMPYP_PsiLancers,4,0,4,0,True
+11,YMTriParteThirtyFour,3,The Cult Of Noon,ADVENT Shieldbearers gain access to psionic powers.,PsiBearers,PsiBearers,ARFMPYP_PsiBearers,4,0,4,0,True
+12,YMTriParteThirtyThree,1,Nineties Blues,Sectoids gain Stun Launchers.,NinetiesBlues,NinetiesBlues,ARFMPYP_NinetiesBlues,3,0,3,0,True
+13,YMTriParteThirtyThree,2,With A Whiff Of Grapeshot,ADVENT Captains gain Shredder Guns.,CaptainGrapeshot,CaptainGrapeshot,ARFMPYP_CaptainGrapeshot,3,0,3,0,True
+14,YMTriParteThirtyThree,3,"Anyway, I Started Blasting",ADVENT Stunlancers gain Plasma Blasters.,StartedBlasting,StartedBlasting,ARFMPYP_StartedBlasting,3,0,3,0,True
+15,YMTriParteThirtyTwo,1,Motivational Executions,ADVENT Captains gain increased sight range and detection radii.,MotivationalExecutions,MotivationalExecutions,ARFMPYP_MotivationalExecutions,3,0,3,0,True
+16,YMTriParteThirtyTwo,2,Revenge Of The Pudding Empire,Faceless are greatly empowered while not on fire.,PuddingEmpire,PuddingEmpire,ARFMPYP_PuddingEmpire,3,0,3,0,True
+17,YMTriParteThirtyTwo,3,Massive Day For The Unemployed,Sectoids gain the ability to steal loot drops.,MassiveDay,MassiveDay,ARFMPYP_MassiveDay,3,0,3,0,True
+18,YMTriParteThirtyOne,1,Sectoid Tea Party,Sectoids gain an overwhelming bonus to effective Psi Offense against targets they're flanking.,SectoidTeaParty,SectoidTeaParty,ARFMPYP_SectoidTeaParty,3,0,3,0,True
+19,YMTriParteThirtyOne,2,Snake Oilers,Melee attacks against Vipers will be downgraded by a tier.,SnakeOilers,SnakeOilers,ARFMPYP_SnakeOilers,3,0,3,0,True
+20,YMTriParteThirtyOne,3,Boxing Bugs,Chryssalids melee hit rolls are upgraded by a tier.,LiddyBoxing,LiddyBoxing,ARFMPYP_LiddyBoxing,3,0,3,0,True
+21,YMTriParteThirty,1,Police Brutality,Stunlancers gain the ability to take one additional action each turn after Stunlancing.,PoliceBrutality,PoliceBrutality,ARFMPYP_PoliceBrutality,3,0,3,0,True
+22,YMTriParteThirty,2,Salt And Pepper,Some enemies deal increased damage from damage over time effects.,SaltAndPepper,SaltAndPepper,ARFMPYP_SaltAndPepper,3,0,3,0,True
+23,YMTriParteThirty,3,Silly Little Bleeder,Chryssalids gain a third action point.,SillyLittleBleeder,SillyLittleBleeder,ARFMPYP_SillyLittleBleeder,3,0,3,0,True
+24,YMTriParteTwentyNine,1,Date Time Error,Some Psionic Enemies gain Temporal Warfare abilities.,TimeWar,TimeWar,ARFMPYP_TimeWar,4,0,4,0,True
+25,YMTriParteTwentyNine,2,Moving Different,Spectres and Codices become impossible to hit with Sniper Rifles.,AvoidSnipes,AvoidSnipes,ARFMPYP_AvoidSnipes,4,0,4,0,True
+26,YMTriParteTwentyNine,3,That's No Ordinary Rabbit,Mutons and Berserkers become resistant to armor shredding.,NoOrdinaryRabbit,NoOrdinaryRabbit,ARFMPYP_NoOrdinaryRabbit,4,0,4,0,True
+27,YMTriParteTwentyEight,1,Codex Vexari,Being hit by Psionic bombs will prevent most explosives from being used.,CodexSadness,CodexSadness,ARFMPYP_CodexSadness,4,0,4,0,True
+28,YMTriParteTwentyEight,2,Unwilling Sacrifices,"Vipers will use bound targets as Body Shields, redirecting all non-melee attacks against their victim.",ViperShields,ViperShields,ARFMPYP_ViperShields,4,0,4,0,True
+29,YMTriParteTwentyEight,3,Indomitable Force,Berserkers will no longer panic and gain near total immunity to non-mentally impairing status effects.,IndomitableForce,IndomitableForce,ARFMPYP_IndomitableForce,4,0,4,0,True
+30,YMTriParteTwentySeven,1,Deadly Memes,Sectoid Mindspins gain the ability to detonate carried explosives.,Soulfuse,Soulfuse,ARFMPYP_Soulfuse,3,0,3,0,True
+31,YMTriParteTwentySeven,2,Paynonets,Muton Bayonets are much more likely to incapacitate targets hit.,Paynonets,Paynonets,ARFMPYP_Paynonets,3,0,3,0,True
+32,YMTriParteTwentySeven,3,Ghost Signal,Spectres gain the ability to hijack mechanized units.,GhostSignal,GhostSignal,ARFMPYP_GhostSignal,3,0,3,0,True
+33,YMTriParteTwentySix,1,Elite Bashars,Elite Mutons gain a large bonus to their chances of obtaining a <font color='#7920f5'>Bashar</font> promotion.,EliteBashars,EliteBashars,ARFMPYP_EliteBashars,12,0,12,0,True
+34,YMTriParteTwentySix,2,Unique Bashars,Unique Mutons gain a large bonus to their chances of obtaining a <font color='#7920f5'>Bashar</font> promotion.,UniqueBashars,UniqueBashars,ARFMPYP_UniqueBashars,12,0,12,0,True
+35,YMTriParteTwentySix,3,Mundane Bashars,Regular Mutons gain a large bonus to their chances of obtaining a <font color='#7920f5'>Bashar</font> promotion.,MundaneBashars,MundaneBashars,ARFMPYP_MundaneBashars,12,0,12,0,True
+36,YMTriParteTwentyFive,1,We Got The Rockets,ADVENT Rockets and Micro Missiles have an expanded detonation radius.,WeGotTheRockets,WeGotTheRockets,ARFMPYP_WeGotTheRockets,2,0,2,0,True
+37,YMTriParteTwentyFive,2,Bedlam Blasting,Alien Grenades have an exapnded detonation radius.,BedlamBlasting,BedlamBlasting,ARFMPYP_BedlamBlasting,2,0,2,0,True
+38,YMTriParteTwentyFive,3,Nightmare Fuel,Purifier chemthrowers have an expanded cone of fire.,NightmareFuel,NightmareFuel,ARFMPYP_NightmareFuel,2,0,2,0,True
+39,YMTriParteTwentyFour,1,Trauma Amplifiers,Soldiers hit by a Stunlance attack will suffer the maximum possible wound times.,PainTrain,PainTrain,ARFMPYP_PainTrain,5,0,5,0,True
+40,YMTriParteTwentyFour,2,High Caliber,"ADVENT Mecs gain a massive bonus to critical chance, doubled on flanks.",HighCaliber,HighCaliber,ARFMPYP_HighCaliber,5,0,5,0,True
+41,YMTriParteTwentyFour,3,Will To Survive,"When the last surviving unit in a squad, ADVENT Troopers become empowered in all aspects.",WillToSurvive,WillToSurvive,ARFMPYP_WillToSurvive,5,0,5,0,True
+42,YMTriParteTwentyThree,1,Suffer Not The Heretic,Priests and Sectoids deal bonus damage against Templars and Alien Defectors.,HereticBane,HereticBane,ARFMPYP_HereticBane,2,0,2,0,True
+43,YMTriParteTwentyThree,2,Purge The Betrayers,Captains and Vipers deal bonus damage against Skirmishers and ADVENT Defectors.,BetrayerBane,BetrayerBane,ARFMPYP_BetrayerBane,2,0,2,0,True
+44,YMTriParteTwentyThree,3,Cleanse The Unclean,Purifiers and Mutons deal bonus damage against Reapers and Mech Troopers.,UnbelieverBane,UnbelieverBane,ARFMPYP_UnbelieverBane,2,0,2,0,True
+45,YMTriParteTwentyTwo,1,Juggernauts,"Sectopods receive half damage while their armor remains, provided that the attack's armor piercing does not equal or exceed their current armor.",Dreadnaughts,Dreadnaughts,ARFMPYP_Dreadnaughts,6,0,6,0,True
+46,YMTriParteTwentyTwo,2,Spinebreakers,Berserker melee attacks deal increased damage to primary targets and now damage targets in an area of effect.,Spinebreakers,Spinebreakers,ARFMPYP_Spinebreakers,6,0,6,0,True
+47,YMTriParteTwentyTwo,3,Absolutely Critical,ADVENT Enemies can critically strike on all attacks. ADVENT Grenades deal double damage on a crit.,AdventCrits,AdventCrits,ARFMPYP_AdventCrits,6,0,6,0,True
+48,YMTriParteTwentyOne,1,Edge of Mind,Mindscorch and Mindspins will disable a random ability of the target Soldier.,EdgeOfMind,EdgeOfMind,ARFMPYP_EdgeOfMind,4,0,4,0,True
+49,YMTriParteTwentyOne,2,Pyres of Dawn,Purifier Flamethrowers deprive Soldiers of their ability points.,BlindingRockets,PyresOfDawn,ARFMPYP_PyresOfDawn,4,0,4,0,False
+50,YMTriParteTwentyOne,3,Grail Curse,Psionic Bombs deprive Soldiers of their ability charges.,GrailCurse,GrailCurse,ARFMPYP_GrailCurse,4,0,4,0,True
+51,YMTriParteTwenty,1,Lightning Storms,Sectopod Lightning fields will Stun XCOM units.,StunningField,StunningField,ARFMPYP_StunningField,6,0,6,0,True
+52,YMTriParteTwenty,2,Blinding Detonations,MEC Micro Missiles will Blind XCOM soldiers hit.,BlindingRockets,BlindingRockets,ARFMPYP_BlindingRockets,6,0,6,0,True
+53,YMTriParteTwenty,3,Battle Premonitions,Archons can no longer be hit by attacks from beyond their line of sight.,ArchonSteroid,ArchonSteroid,ARFMPYP_ArchonSteroid,6,0,6,0,True
+54,YMTriParteNineteen,1,Beagle Busting,Shieldbearer energy shields halve all damage taken by shielded enemies while the shield remains.,Beaglebusting,Beaglebusting,ARFMPYP_Beaglebusting,3,0,3,0,True
+55,YMTriParteNineteen,2,Battle Born,"Mutons receive half damage while their armor remains, provided that the attack's armor piercing does not equal or exceed their current armor.",Battleborn,Battleborn,ARFMPYP_Battleborn,3,0,3,0,True
+56,YMTriParteNineteen,3,Holy Warriors,Enemies using Holy Warrior reduce damage taken by themselves and their target by half.,Battlehaunt,Battlehaunt,ARFMPYP_Battlehaunt,3,0,3,0,True
+57,YMTriParteEighteen,1,Drone Overlords,"Enemies gain +50 Aim against Stunned Soldiers, and +10 Aim against Disoriented Soldiers.",PYPDroneOverlordsUnlock,PYPDroneOverlordsUnlock,,3,0,3,0,True
+58,YMTriParteEighteen,2,Chemical Pinions,Blazing Pinions create horrific Acidic detonations on impact.,ChemicalPinions,ChemicalPinions,ARFMPYP_ChemicalPinions,3,0,3,0,True
+59,YMTriParteEighteen,3,Soul Pyres,Sectoid Mindspins will set the target on fire.,SoulPyres,SoulPyres,ARFMPYP_SoulPyres,3,0,3,0,True
+60,YMTriParteSeventeen,1,Deep Penetration,MEC attacks ignore armor.,DeepPenetration,DeepPenetration,ARFMPYP_DeepPenetration,4,0,4,0,True
+61,YMTriParteSeventeen,2,Back Breakers,"Muton bayonet attacks afflict soldiers with Brittle, greatly increasing all damage taken from enemies in close range.",BackBreakers,BackBreakers,ARFMPYP_BackBreakers,4,0,4,0,True
+62,YMTriParteSeventeen,3,Bewildering Shocks,"Stunlance attacks afflict soldiers with Bewildered, greatly increasing all damage taken when hit by multiple attacks in the same turn.",BewilderingShocks,BewilderingShocks,ARFMPYP_BewilderingShocks,4,0,4,0,True
+63,YMTriParteSixteen,1,Death Curse,"While a Soldier is under the sway of Horror, damage dealt to them becomes a Deathblow.",DeathCurse,DeathCurse,ARFMPYP_DeathCurse,5,0,5,0,True
+64,YMTriParteSixteen,2,Summary Execution,Attacks against Mind Controlled soldiers become Deathblows.,PYPExecutionUnlock,PYPExecutionUnlock,,5,0,5,0,True
+65,YMTriParteSixteen,3,Marked For Death,Attacks against Marked Soldiers deal Double Damage.,PYPMarkedForDeathUnlock,PYPMarkedForDeathUnlock,,5,0,5,0,True
+66,YMSectopodEmpowerment,1,Advanced Algorithms,Sectopod attacks can no longer graze.,SectopodGymrats,SectopodGymrats,ARFMPYP_SectopodGymrats,6,0,6,0,True
+67,YMSectopodEmpowerment,2,Predictive Targeting,Sectopod attacks will graze instead of missing.,SectopodMania,SectopodMania,ARFMPYP_SectopodMania,6,0,6,0,True
+68,YMSectopodEmpowerment,3,Vital Tracking,Sectopods attacks will always crit on hit.,SectopodShoes,SectopodShoes,ARFMPYP_SectopodShoes,6,0,6,0,True
+69,YMSpectreEmpowerment,1,The Fifth Eye Curse,Spectres will inflict The Fifth Eye Curse when using Horror.,SpectreFifthEye,SpectreFifthEye,ARFMPYP_SpectreFifthEye,5,0,5,0,True
+70,YMSpectreEmpowerment,2,Enigmatic Engineering,Spectres will restore themselves to full health when Vanishing.,SpectreRegen,SpectreRegen,ARFMPYP_SpectreRegen,5,0,5,0,True
+71,YMSpectreEmpowerment,3,Dark Embrace,Spectres will severely damage and rupture their target when inflicting them with Shadowbind.,DarkEmbrace,DarkEmbrace,ARFMPYP_DarkEmbrace,5,0,5,0,True
+72,YMAndromedonEmpowerment,1,Biohazard Blitz,Andromedon chemical weapons inflict blindness upon soldiers.,BlindingAcid,BlindingAcid,ARFMPYP_BlindingAcid,5,0,5,0,True
+73,YMAndromedonEmpowerment,2,Crushing Momentum,Standard Andromedon Melee attacks will now stun soldiers.,StunningStrikes,StunningStrikes,ARFMPYP_StunningStrikes,5,0,5,0,True
+74,YMAndromedonEmpowerment,3,Warp Beacons,Unimpaired Andromedons will teleport to a defensive position upon exhausting their action points.,AndromedonWarpBeacon,AndromedonWarpBeacon,ARFMPYP_AndromedonWarpBeacon,5,0,5,0,True
+75,YMPurifierEmpowerment,1,Chemicals Of Terror,Purifier chemthrowers will Shatter soldiers hit.,SpookyFlame,SpookyFlame,ARFMPYP_SpookyFlame,5,0,5,0,True
+76,YMPurifierEmpowerment,2,Haber's Legacy,Purifier chemthrowers inflict Decrepitude upon soldiers.,CripplingFlame,CripplingFlame,ARFMPYP_CripplingFlame,5,0,5,0,True
+77,YMPurifierEmpowerment,3,Deadly Haze,Purifier chemthrowers deal increased damage and Rupture.,RuinousFlame,RuinousFlame,ARFMPYP_RuinousFlame,5,0,5,0,True
+78,YMTriParteFifteen,1,Haunting Presence,Spectres will teleport to a new position upon being damaged.,SpectreTeleport,SpectreTeleport,ARFMPYP_SpectreTeleport,5,0,5,0,True
+79,YMTriParteFifteen,2,Super Sectoids,Sectoids will fire a bonus shot at their target after using a Mindspin or Standard Shot.,SuperSectoids,SuperSectoids,ARFMPYP_SuperSectoids,5,0,5,0,True
+80,YMTriParteFifteen,3,Oppression,Mutons will fire a bonus shot at their target after suppressing them.,MutonSuppressionShot,MutonSuppressionShot,ARFMPYP_MutonSuppressionShot,5,0,5,0,True
+81,YMTriParteFourteen,1,Solid Sectopods,"While in Low Stance, Sectopods become Stun Immune. While in High Stance, Sectopods gain accuracy and critical chance.",SolidSectopod,SolidSectopod,ARFMPYP_SolidSectopod,7,0,7,0,True
+82,YMTriParteFourteen,2,Super Shells,"While Closed, Gatekeepers gain Stun immunity and Critical Chance. While Open, Gatekeepers gain Mental immunity and a damage bonus.",GatekeeperSupershell,GatekeeperSupershell,ARFMPYP_GatekeeperSupershell,7,0,7,0,True
+83,YMTriParteFourteen,3,Reinforced Plating,Andromedons gain critical immunity and deflect all grazing attacks.,AndromedonPlating,AndromedonPlating,ARFMPYP_AndromedonPlating,7,0,7,0,True
+84,YMTriParteThirteen,1,Purification Planning,Purifiers become hard to hit with reaction attacks.,PurifierUnicorn,PurifierUnicorn,ARFMPYP_PurifierUnicorn,4,0,4,0,True
+85,YMTriParteThirteen,2,Seventh Sense,Mutons become hard to hit with squadsight attacks.,MutonTapdancer,MutonTapdancer,ARFMPYP_MutonTapdancer,4,0,4,0,True
+86,YMTriParteThirteen,3,Close Quarters Combat,Stunlancers become hard to hit with melee attacks.,Stunmancy,Stunmancy,ARFMPYP_Stunmancy,4,0,4,0,True
+87,YMTriParteTwelve,1,Atomizer Beams,Gatekeepers and related enemies gain increased beam accuracy and beam damage.,CHAGatekeeperGirlboss,CHAGatekeeperGirlboss,ARFMDESW_CHAGatekeeperGirlboss,7,0,7,0,True
+88,YMTriParteTwelve,2,Hypertoxicitiy,Poison damage inflicted upon XCOM Soldiers by Vipers and related enemies will deal half of the target's health as bonus damage.,MurderDrool,MurderDrool,ARFMPYP_MurderDrool,7,0,7,0,True
+89,YMTriParteTwelve,3,Juggernautical,Berserkers gain immunity to critical hits and bonus armor.,Zerkernaut,Zerkernaut,ARFMPYP_Zerkernaut,7,0,7,0,True
+90,YMTriParteEleven,1,Defensive Tactics,Mutons and some Advent Elites are granted the ability to reposition after firing a Standard Shot.,CHAMutonReposition,CHAMutonReposition,ARFMDESW_CHAMutonReposition,3,0,3,0,True
+91,YMTriParteEleven,2,Lethal Coils,Binding attacks are empowered.,CHASnekSnuggles,CHASnekSnuggles,ARFMDESW_CHASnekSnuggles,3,0,3,0,True
+92,YMTriParteEleven,3,Necromantic Rituals,"Psi Zombies are more mobile, more accurate, and their attacks deal more damage.",ZombieRoids,ZombieRoids,ARFMPYP_ZombieRoids,3,0,3,0,True
+93,YMTriParteTen,1,Spectre Troubles,Spectres have a chance to reduce their cooldowns and gain an immediate special action when targeted with a hostile ability.,CHASpectreTrouble,CHASpectreTrouble,ARFMDESW_CHASpectreTrouble,5,0,5,0,True
+94,YMTriParteTen,2,Elite Combatants,Andromedon Melee Attacks have no action cost on a miss.,CHAAndromedonGigachad,CHAAndromedonGigachad,ARFMDESW_CHAAndromedonGigachad,5,0,5,0,True
+95,YMTriParteTen,3,Enhanced Warframes,Modified Keeper and Sectopod Warframes gain immunity to Stuns and Psionic Damage.,CHAEnhancedWarframes,CHAEnhancedWarframes,ARFMDESW_CHAEnhancedWarframes,5,0,5,0,True
+96,YMTriParteNine,1,Twin Chambers,"Andromedons gain Multiattacks, firing a follow up shot after every standard shot taken.",AndromedonDoubleTap,AndromedonDoubleTap,ARFMPYP_AndromedonDoubleTap,7,0,7,0,True
+97,YMTriParteNine,2,Awaken My Masters,Sectopods gain the ability to return fire.,CHAAwakenMyPoddies,CHAAwakenMyPoddies,ARFMDESW_CHAAwakenMyPoddies,7,0,7,0,True
+98,YMTriParteNine,3,The New Breed,"Chryssalids gain <font color='#b5a642'>Deathblow</font> against humans, ignore all armor, and will have an action point refunded on successful hit or crit.",CHALiddyRoids,CHALiddyRoids,ARFMDESW_CHALiddyRoids,7,0,7,0,True
+99,YMTriParteEight,1,Restoration Protocols,Codices will rapidly regenerate health.,CHARestorationProtocols,CHARestorationProtocols,ARFMDESW_CHARestorationProtocols,5,0,5,0,True
+100,YMTriParteEight,2,Unchecked Brutality,Muton and Berserker attacks cause will loss in all soldiers that witness them.,CHAMutonBrutal,CHAMutonBrutal,ARFMDESW_CHAMutonBrutal,5,0,5,0,True
+101,YMTriParteEight,3,Barrage Protocols,Archons may take an additional offensive action after using a pinions ability.,CHASuperArchons,CHASuperArchons,ARFMDESW_CHASuperArchons,5,0,5,0,True
+102,YMTriParteSeven,1,Safety Protocols,Alerted Codices will duplicate themselves at the end of their turn. Duplicates are unable to duplicate themselves.,CHASafetyProtocols,CHASafetyProtocols,ARFMDESW_CHASafetyProtocols,5,0,5,0,True
+103,YMTriParteSeven,2,Priority Targeting,"Whenever a target is marked, most ADVENT Units will immediately open fire on the marked target.",CHAPriorityTargeting,CHAPriorityTargeting,ARFMDESW_CHAPriorityTargeting,5,0,5,0,True
+104,YMTriParteSeven,3,Advanced Training,Mutons and Stunlancers will return fire against missed attacks.,CHAAdvancedTraining,CHAAdvancedTraining,ARFMDESW_CHAAdvancedTraining,5,0,5,0,True
+105,YMTriParteSix,1,Warsteel Alloys,"Some mechanized units gain immunity to Acid and Frost, a point of bonus armor, and resistance to explosives.",CHARoboArmor,CHARoboArmor,ARFMDESW_CHARoboArmor,5,0,5,0,True
+106,YMTriParteSix,2,Armor Sealing,Mutons and some Elite Aliens gain Sealed armor.,CHAAlienSealedArmor,CHAAlienSealedArmor,ARFMDESW_CHAAlienSealedArmor,5,0,5,0,True
+107,YMTriParteSix,3,Psychic Shielding,Andromedons and other elites gain bonus resistance against Mind Control and other Offensive Stat Rolls.,CHAPsychicScreens,CHAPsychicScreens,ARFMDESW_CHAPsychicScreens,5,0,5,0,True
+108,YMTriParteFive,1,Advanced Tactical Processors,"Robotic units gain the ability to take actions without ending their turn, and bonuses when making multiple attacks against the same target.",CHARoboMadness,CHARoboMadness,ARFMDESW_CHARoboMadness,5,0,5,0,True
+109,YMTriParteFive,2,Smart Munitions,The first Standard Shot fired each turn by Shieldbearers and Mutons is made a free action.,CHAWoodpecker,CHAWoodpecker,ARFMDESW_CHAWoodpecker,5,0,5,0,True
+110,YMTriParteFive,3,Network Repairs,ADVENT Troopers and some Advent Elites gain a chance to return fire with an Overwatch shot when fired upon.,CHANetworkRepairs,CHANetworkRepairs,ARFMDESW_CHANetworkRepairs,5,0,5,0,True
+111,YMTriParteFour,1,Blood Frenzy,Frenzied Archons will heal from any damage dealt to XCOM.,CHAArchonTurbo,CHAArchonTurbo,ARFMDESW_CHAArchonTurbo,4,0,4,0,True
+112,YMTriParteFour,2,Tactical Analysis,"ADVENT Troopers, Shieldbearers, and ADVENT Leaders gain a reaction shot against any hostile unit that moves in their proximity.",CHATacticalAnal,CHATacticalAnal,ARFMDESW_CHATacticalAnal,4,0,4,0,True
+113,YMTriParteFour,3,Advanced Melee Combat Training,Stunlancers gain the ability to counterattack against melee attacks.,CHAStunlancerCounter,CHAStunlancerCounter,ARFMDESW_CHAStunlancerCounter,4,0,4,0,True
+114,YMTriParteThree,1,Slippery Stalkers,Sectoids and Vipers acquire a stack of untouchable and inflict a point of rupture on critical attacks.,CHASlipperyStalkers,CHASlipperyStalkers,ARFMDESW_CHASlipperyStalkers,4,0,4,0,True
+115,YMTriParteThree,2,Biological Augmentation,Critical hits by Faceless and Berserkers refund all action points. Faceless attacks are significantly more damaging.,CHAFacelessJelly,CHAFacelessJelly,ARFMDESW_CHAFacelessJelly,4,0,4,0,True
+116,YMTriParteThree,3,Blast Resistant Skin,Some Alien Units gain bonus armor and take reduced damage from explosives.,CHAMutonSkin,CHAMutonSkin,ARFMDESW_CHAMutonSkin,4,0,4,0,True
+117,YMTriParteTwo,1,Power Through Faith,Priest psionic abilities become free actions.,CHAPriestProtein,CHAPriestProtein,ARFMDESW_CHAPriestProtein,4,0,4,0,True
+118,YMTriParteTwo,2,ICE Protocols,"Codices gain the ability to fire on soldiers that miss their attacks, up to twice per turn.",CHAICEProtocols,CHAICEProtocols,ARFMDESW_CHAICEProtocols,4,0,4,0,True
+119,YMTriParteTwo,3,Close Quarters Combat,"Mutons gain a large bonus to their chances of dodging, and a massive bonus to counterattacking melee attacks.",CHAMutonCQC,CHAMutonCQC,ARFMDESW_CHAMutonCQC,4,0,4,0,True
+120,YMTriParteOne,1,Deep Cover Protocols,Many ADVENT Units gain the ability to use Low Cover as Full Cover.,CHATroopyFace,CHATroopyFace,ARFMDESW_CHATroopyFace,4,0,4,0,True
+121,YMTriParteOne,2,Incineration Pods,Purifier flame weaponry effectiveness is enhanced.,CHAIncinerationPods,CHAIncinerationPods,ARFMDESW_CHAIncinerationPods,4,0,4,0,True
+122,YMTriParteOne,3,Adaptive Musculature,Faceless and Berserkers gain an additional move-only action point.,CHASpeedyGonzales,CHASpeedyGonzales,ARFMDESW_CHASpeedyGonzales,4,0,4,0,True
+123,YMMECEnhancement,1,Shaped Detonations,Micro Missiles gain a flat damage bonus and additionally deal a percentage of health as bonus damage to soldiers.,MacroMissiles,MacroMissiles,ARFMPYP_MacroMissiles,0,3,0,3,True
+124,YMMECEnhancement,2,Terrain Mapping,MECs gain bonus aim scaling with distance travelled in a turn.,TerrainMapping,TerrainMapping,ARFMPYP_TerrainMapping,0,3,0,3,True
+125,YMMECEnhancement,3,Alloyed Armor,MEC Armor is increased.,MECArmor,MECArmor,ARFMPYP_MECArmor,0,3,0,3,True
+126,YMMutonEnhancement,1,Heavy Hitters,Mutons can critically strike on all attacks.,HitterMuton,HitterMuton,ARFMPYP_HitterMuton,0,3,0,3,True
+127,YMMutonEnhancement,2,Brutalist Strength,Muton attacks will never graze.,BrutalistMuton,BrutalistMuton,ARFMPYP_BrutalistMuton,0,3,0,3,True
+128,YMMutonEnhancement,3,Hyper Reactive,Muton reaction fire is near guaranteed to hit.,ReactiveMuton,ReactiveMuton,ARFMPYP_ReactiveMuton,0,3,0,3,True
+129,YMShieldbearerMindLink,1,Mind Link - Perception,Shieldbearers gain bonus aim for every living squadmate.,ShieldbearerPerceptionLink,ShieldbearerPerceptionLink,ARFMPYP_ShieldbearerPerceptionLink,0,3,0,3,True
+130,YMShieldbearerMindLink,2,Mind Link - Precision,Shieldbearers gain bonus critical chance for every living squadmate.,ShieldbearerPrecisionLink,ShieldbearerPrecisionLink,ARFMPYP_ShieldbearerPrecisionLink,0,3,0,3,True
+131,YMShieldbearerMindLink,3,Mind Link - Tactics,Shieldbearers gain bonus defense for every living squadmate.,ShieldbearerTacticLink,ShieldbearerTacticLink,ARFMPYP_ShieldbearerTacticLink,0,3,0,3,True
+132,YMLancerMindLink,1,Mind Link - Perception,Lancers gain bonus aim for every living squadmate.,LancerPerceptionLink,LancerPerceptionLink,ARFMPYP_LancerPerceptionLink,0,3,0,3,True
+133,YMLancerMindLink,2,Mind Link - Precision,Lancers gain bonus critical chance for every living squadmate.,LancerPrecisionLink,LancerPrecisionLink,ARFMPYP_LancerPrecisionLink,0,3,0,3,True
+134,YMLancerMindLink,3,Mind Link - Tactics,Lancers gain bonus defense for every living squadmate.,LancerTacticLink,LancerTacticLink,ARFMPYP_LancerTacticLink,0,3,0,3,True
+135,YMPriestMindLink,1,Mind Link - Perception,Priests gain bonus aim for every living squadmate.,PriestPerceptionLink,PriestPerceptionLink,ARFMPYP_PriestPerceptionLink,0,3,0,3,True
+136,YMPriestMindLink,2,Mind Link - Precision,Priests gain bonus critical chance for every living squadmate.,PriestPrecisionLink,PriestPrecisionLink,ARFMPYP_PriestPrecisionLink,0,3,0,3,True
+137,YMPriestMindLink,3,Mind Link - Tactics,Priests gain bonus defense for every living squadmate.,PriestTacticLink,PriestTacticLink,ARFMPYP_PriestTacticLink,0,3,0,3,True
+138,YMOfficerMindLink,1,Mind Link - Perception,Officers gain bonus aim for every living squadmate.,OfficerPerceptionLink,OfficerPerceptionLink,ARFMPYP_OfficerPerceptionLink,0,3,0,3,True
+139,YMOfficerMindLink,2,Mind Link - Precision,Officers gain bonus critical chance for every living squadmate.,OfficerPrecisionLink,OfficerPrecisionLink,ARFMPYP_OfficerPrecisionLink,0,3,0,3,True
+140,YMOfficerMindLink,3,Mind Link - Tactics,Officers gain bonus defense for every living squadmate.,OfficerTacticLink,OfficerTacticLink,ARFMPYP_OfficerTacticLink,0,3,0,3,True
+141,YMTrooperMindLink,1,Mind Link - Perception,Troopers gain bonus aim for every living squadmate.,TrooperPerceptionLink,TrooperPerceptionLink,ARFMPYP_TrooperPerceptionLink,0,3,0,3,True
+142,YMTrooperMindLink,2,Mind Link - Precision,Troopers gain bonus critical chance for every living squadmate.,TrooperPrecisionLink,TrooperPrecisionLink,ARFMPYP_TrooperPrecisionLink,0,3,0,3,True
+143,YMTrooperMindLink,3,Mind Link - Tactics,Troopers gain bonus defense for every living squadmate.,TrooperTacticLink,TrooperTacticLink,ARFMPYP_TrooperTacticLink,0,3,0,3,True
+144,YMPriestEnhancement,1,Void Priests,Priests will teleport upon taking damage.,VoidPriest,VoidPriest,ARFMPYP_VoidPriest,0,3,0,3,True
+145,YMPriestEnhancement,2,Battle Priests,Priests heal whenever XCOM is damaged.,BattlePriest,BattlePriest,ARFMPYP_BattlePriest,0,3,0,3,True
+146,YMPriestEnhancement,3,Umbra Priests,Priest attacks cause will loss in all witnesses.,UmbraPriest,UmbraPriest,ARFMPYP_UmbraPriest,0,3,0,3,True
+147,YMOfficerEnhancement,1,Defensive Tactics,Officer cover bonuses are doubled.,OfficerDefense,OfficerDefense,ARFMPYP_OfficerDefense,0,3,0,3,True
+148,YMOfficerEnhancement,2,Acceleration Chambers,Officers gain a bonus to damage dealt.,OfficerDamage,OfficerDamage,ARFMPYP_OfficerDamage,0,3,0,3,True
+149,YMOfficerEnhancement,3,Smart Scopes,Officers gain bonus aim.,OfficerAim,OfficerAim,ARFMPYP_OfficerAim,0,3,0,3,True
+150,YMTrooperEnhancement,1,Defensive Tactics,Trooper cover bonuses are doubled.,TrooperDefense,TrooperDefense,ARFMPYP_TrooperDefense,0,3,0,3,True
+151,YMTrooperEnhancement,2,Acceleration Chambers,Troopers gain a bonus to damage dealt.,TrooperDamage,TrooperDamage,ARFMPYP_TrooperDamage,0,3,0,3,True
+152,YMTrooperEnhancement,3,Smart Scopes,Troopers gain bonus aim.,TrooperAim,TrooperAim,ARFMPYP_TrooperAim,0,3,0,3,True
+153,YMSectoidEnhancement,1,Mnemonics,Sectoids gain a bonus to offensive Stat Rolls,SectoidPsi,SectoidPsi,ARFMPYP_SectoidPsi,0,3,0,3,True
+154,YMSectoidEnhancement,2,Amplifiers,Sectoids gain a bonus to damage dealt.,SectoidDamage,SectoidDamage,ARFMPYP_SectoidDamage,0,3,0,3,True
+155,YMSectoidEnhancement,3,Calibration,Sectoids gain bonus aim,SectoidAim,SectoidAim,ARFMPYP_SectoidAim,0,3,0,3,True
+156,YMStunlancerEnhancement,1,Defensive Tactics,Stunlancer cover bonuses are doubled.,StunlancerDefense,StunlancerDefense,ARFMPYP_StunlancerDefense,0,3,0,3,True
+157,YMStunlancerEnhancement,2,Vanguards,Stunlancers gain a move-only action point.,StunlancerMove,StunlancerMove,ARFMPYP_StunlancerMove,0,3,0,3,True
+158,YMStunlancerEnhancement,3,Eagle Eyes,Stunlancers gain bonus aim.,StunlancerAim,StunlancerAim,ARFMPYP_StunlancerAim,0,3,0,3,True
+159,YMPurifierEnhancement,1,Cranial Reinforcement,Purifiers become immune to Stuns and Mental Impairment.,PurifierCranialReinforcement,PurifierCranialReinforcement,ARFMPYP_PurifierCranialReinforcement,0,3,0,3,True
+160,YMPurifierEnhancement,2,Regeneratives,Purifiers rapidly regenerate health.,PurifierRegeneration,PurifierRegeneration,ARFMPYP_PurifierRegeneration,0,3,0,3,True
+161,YMPurifierEnhancement,3,Armor,Purifiers gain extra armor.,PurifierArmor,PurifierArmor,ARFMPYP_PurifierArmor,0,3,0,3,True
+162,YMTrooperGrenades,1,Plasma Grenades,ADVENT Troopers gain Plasma Grenades.,ActivateTrooperPlasmaGrenades,ActivateTrooperPlasmaGrenades,ARFMPYP_TrooperPlasmaGrenade,2,0,2,0,True
+163,YMTrooperGrenades,2,Gas Grenades,ADVENT Troopers gain Gas Grenades.,ActivateTrooperGasGrenades,ActivateTrooperGasGrenades,ARFMPYP_TrooperGasGrenade,2,0,2,0,True
+164,YMTrooperGrenades,3,Acid Grenades,ADVENT Troopers gain Acid Grenades.,ActivateTrooperAcidGrenades,ActivateTrooperAcidGrenades,ARFMPYP_TrooperAcidGrenade,2,0,2,0,True
+165,YMStunlancerGrenades,1,Plasma Grenades,ADVENT Stunlancers gain Plasma Grenades.,ActivateStunlancerPlasmaGrenades,ActivateStunlancerPlasmaGrenades,ARFMPYP_StunlancerPlasmaGrenade,2,0,2,0,True
+166,YMStunlancerGrenades,2,Gas Grenades,ADVENT Stunlancers gain Gas Grenades.,ActivateStunlancerGasGrenades,ActivateStunlancerGasGrenades,ARFMPYP_StunlancerGasGrenade,2,0,2,0,True
+167,YMStunlancerGrenades,3,Acid Grenades,ADVENT Stunlancers gain Acid Grenades.,ActivateStunlancerAcidGrenades,ActivateStunlancerAcidGrenades,ARFMPYP_StunlancerAcidGrenade,2,0,2,0,True
+168,YMTriParteFortyFive,1,Smart Shields,Energy Shields heal and cleanse harmful effects from enemies.,SmartShields,SmartShields,ARFMPYP_SmartShields,3,0,3,0,True
+169,YMTriParteFortyFive,2,Adaptive Evolution,Faceless gain adaptive damage reduction against damage types taken.,AdaptiveEvolution,AdaptiveEvolution,ARFMPYP_AdaptiveEvolution,3,0,3,0,True
+170,YMTriParteFortyFive,3,Hemorrhagic Venom,Poison spit inflicts Corrupted Blood upon XCOM units.,HemorrhagicVenom,HemorrhagicVenom,ARFMPYP_HemorrhagicVenom,3,0,3,0,True
+171,YMTriParteFortyFour,1,Corrosive Venom,Poison spit also inflicts acid upon XCOM units.,CorrosiveVenom,CorrosiveVenom,ARFMPYP_CorrosiveVenom,3,0,3,0,True
+172,YMTriParteFortyFour,2,Hooked Claws,Faceless Claw attacks inflict Bleeding upon XCOM units.,FacelessBleed,FacelessBleed,ARFMPYP_FacelessBleed,3,0,3,0,True
+173,YMTriParteFortyFour,3,Blinding Fumes,Purifier Chemthrowers inflict Blindness upon XCOM units.,PurifierBlind,PurifierBlind,ARFMPYP_PurifierBlind,3,0,3,0,True
+174,YMTriParteFortyThree,1,Total Eyesores,Psionic bombs inflict a minor blind on XCOM units hit.,CodiceBlind,CodiceBlind,ARFMPYP_CodiceBlind,4,0,4,0,True
+175,YMTriParteFortyThree,2,Psychedelic Influence,Psionic bombs disorient XCOM units hit.,CodiceDiscord,CodiceDiscord,ARFMPYP_CodiceDiscord,4,0,4,0,True
+176,YMTriParteFortyThree,3,Menace Rising,Psionic bombs have a small chance to stun XCOM units hit.,CodiceStun,CodiceStun,ARFMPYP_CodiceStun,4,0,4,0,True
+177,YMTriParteFortyTwo,1,Vigilante Injustice,Civilians gain increased detection range.,CivieDetect,CivieDetect,ARFMPYP_CivieDetect,3,0,3,0,True
+178,YMTriParteFortyTwo,2,The Cake Is A Lie,Lack of cake has made Berserkers gain total immunity to most impairing effects.,DayRuining,DayRuining,ARFMPYP_DayRuining,3,0,3,0,True
+179,YMTriParteFortyTwo,3,Ultra Instinct,Stunlancer melee attacks are near guaranteed to hit and crit.,UltraInstinct,UltraInstinct,ARFMPYP_UltraInstinct,3,0,3,0,True
+180,YMTriParteFortyOne,1,Corrupt Officials,ADVENT Officers carry more utility items.,OfficerItems,OfficerItems,ARFMPYP_OfficerItems,3,0,3,0,True
+181,YMTriParteFortyOne,2,Common Thuggery,ADVENT Troopers carry more utility items.,TrooperItems,TrooperItems,ARFMPYP_TrooperItems,3,0,3,0,True
+182,YMTriParteFortyOne,3,Might Makes Right,Mutons carry more utility items.,MutonItems,MutonItems,ARFMPYP_MutonItems,3,0,3,0,True
+183,YMTriParteForty,1,Serpentine Superiority,Vipers gain increased detection range.,ViperDetect,ViperDetect,ARFMPYP_ViperDetect,2,0,2,0,True
+184,YMTriParteForty,2,Probe Enjoyers,Sectoids gain increased detection range.,SectoidDetect,SectoidDetect,ARFMPYP_SectoidDetect,2,0,2,0,True
+185,YMTriParteForty,3,Googly Eyes,Faceless gain increased detection range.,FacelessDetect,FacelessDetect,ARFMPYP_FacelessDetect,2,0,2,0,True
+186,YMTriParteThirtyNine,1,Konga Classes,Skullmining attempts will always fail against Shieldbearers.,KongaTime,KongaTime,ARFMPYP_KongaTime,2,0,2,0,True
+187,YMTriParteThirtyNine,2,Quixote's Revenge,Faceless become faster and gain tremendous aim.,QuixoteRevenge,QuixoteRevenge,ARFMPYP_QuixoteRevenge,2,0,2,0,True
+188,YMTriParteThirtyNine,3,Rage Bait,Sectoids gain a chance to survive one fatal attack that does not bypass sustain.,RageBait,RageBait,ARFMPYP_RageBait,2,0,2,0,True
+189,YMTriParteThirtyEight,1,Embezzled Equipment,ADVENT Officers gain Enhanced Armor.,OfficerRollout,OfficerRollout,ARFMPYP_OfficerRollout,3,0,3,0,True
+190,YMTriParteThirtyEight,2,Tithed Dues,ADVENT Priests gain Enhanced Armor.,PriestRollout,PriestRollout,ARFMPYP_PriestRollout,3,0,3,0,True
+191,YMTriParteThirtyEight,3,Mass Production,ADVENT Troopers gain Enhanced Armor.,TrooperRollout,TrooperRollout,ARFMPYP_TrooperRollout,3,0,3,0,True

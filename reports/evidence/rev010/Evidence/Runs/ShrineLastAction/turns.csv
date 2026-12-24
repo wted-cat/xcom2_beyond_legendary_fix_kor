@@ -1,0 +1,7 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+,,1175,1,1,16,3794,AHWAltar,AHWAltarCharge,3794,,"3,0","12,3>12,3","False,True",eHit_Success
+,,1193,1,1,16,3851,AdvTrooperM1,StandardMove,0,,"2,1","55,38>59,35","False,False",eHit_Success
+,,1194,1,1,16,3851,AdvTrooperM1,StandardShot,3628,,"1,0","59,35>59,35","False,False",eHit_Success
+,,1508,2,2,16,3794,AHWAltar,AHWAltarDesolate,3794,"3893,3953,3923,3983,3319,","1,0","12,3>12,3","True,False",eHit_Success
+,,1624,2,2,16,3851,AdvTrooperM1,StandardMove,0,,"2,1","55,38>59,35","False,False",eHit_Success
+,,1625,2,2,16,3851,AdvTrooperM1,StandardShot,2178,,"1,0","59,35>59,35","False,False",eHit_Crit

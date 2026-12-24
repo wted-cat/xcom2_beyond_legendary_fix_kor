@@ -1,0 +1,43 @@
+[
+ {
+  "time": "2026.12.23-21.27.47"
+ },
+ {
+  "time": "2026.12.23-21.27.49"
+ },
+ {
+  "exception": "0xc0000005",
+  "module": "XCom2.exe",
+  "location": "0xa88f56",
+  "bytes": 118643292,
+  "time": "2026.12.23-21.29.05"
+ },
+ {
+  "exception": "0xc0000005",
+  "module": "XCom2.exe",
+  "location": "0xa88f56",
+  "bytes": 118673981,
+  "time": "2026.12.23-21.29.21"
+ },
+ {
+  "exception": "0x1",
+  "module": "KERNELBASE.dll",
+  "location": "0xc56ca",
+  "bytes": 294822643,
+  "time": "2026.12.23-21.33.26"
+ },
+ {
+  "exception": "0xc00000fd",
+  "module": "XCom2.exe",
+  "location": "0x10a3f18",
+  "bytes": 571310597,
+  "time": "2026.12.23-22.04.08"
+ },
+ {
+  "exception": "0xc00000fd",
+  "module": "XCom2.exe",
+  "location": "0x10a3f18",
+  "bytes": 437604801,
+  "time": "2026.12.23-22.28.12"
+ }
+]

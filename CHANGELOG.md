@@ -1,6 +1,27 @@
-# rev001–rev008 변경 이력
+# rev001–rev010 변경 이력
 
 **LWOTC Coarse - Enemy AI and Encounters**의 버전별 게임 동작과 검증 범위를 정리했습니다. 각 보고서에서 재현 조건과 실제 기록을 확인할 수 있습니다. [설치 안내](README.md)
+
+## rev010 — 능력치 대결, 공격 후 효과와 스토리 병력
+
+- **섹토이드와 사이오닉 차폐**의 보정이 실제 능력치 대결에 반영됩니다. 한 번에 여러 표적을 상대해도 표적마다 측면 노출과 방어 효과를 따로 계산합니다.
+- **조이사이트 캡스톤**의 원한은 추가 피해를 주지 않는 대응 사격이나 피해 기록이 없는 명중으로 사라지지 않습니다. **미끄러운 추적자들**의 치명타 보상은 공격 직전에 일반 행동력이 없어도 적용됩니다.
+- **얼어붙은 심장**의 화상 중 조준 보정이 원본 설정을 따릅니다. 시험한 구성에서는 +15에서 +20으로 바뀝니다.
+- **스토리 임무**에서 선택 모드의 유닛이 없으면 그 자리에 원래 선정된 유닛을 복원합니다. `ZERO SANITY` 선택과 나머지 병력은 유지합니다.
+
+Coarse Edition에서 위태로운 갈망을 켠 전설 난이도로 부분 검증했습니다. 바샤르 장비 21종의 첫 행동, 선택받은 자의 보석 조합 1,728개의 능력 부여와 순서별 예측을 확인했습니다. `rev009` 전술 저장 사본 1개는 불러오기와 재저장 후 재실행까지 확인했습니다. 기존 전략 저장과 전체 캠페인 진행은 미확인입니다.
+
+[rev010 단독 변경 이력](rev010/CHANGELOG.md) / [수정 및 검증 보고서](reports/ModReport_CoarseEnemyAIAndEncounters_rev010.md) / [설치 ZIP](rev010/AI_Encounter_Fixes_rev010.zip)
+
+## rev009 — 스펙터의 유령 신호와 위태로운 갈망의 전투 효과
+
+- **스펙터**가 모습을 드러냈을 때 제어할 수 있는 기계가 있으면 유령 신호를 우선 시도합니다. 쓸 수 없으면 기존 행동으로 넘어갑니다.
+- **코덱스와 페이스리스**는 고른 카드에 따라 사이오닉 폭탄으로 실명, 혼란, 기절 중 하나를 유발하거나 발톱으로 출혈을 일으킵니다. 페이스리스가 다른 강화를 받아도 적응 진화(Adaptive Evolution, 가칭)가 유지됩니다.
+- **보급 강화**는 첫 유효 수류탄에만 3개를 한 번 더 지급합니다. 방어구를 파쇄할 때 같은 공격의 파쇄량이 두 번 더해지던 문제도 고쳤습니다. 섹토이드의 치명상 생존 확률은 기본값 50%에 맞춰 51%에서 50%로 바로잡았습니다.
+
+Coarse Edition에서 위태로운 갈망을 켠 전설 난이도로 부분 검증했습니다. 원본이 추가한 카드 8장을 포함해 64장, 선택지 192개를 대조했습니다. 같은 유닛에 적용한 강화 3,826쌍은 순서를 바꿔도 구성과 수량이 일치했습니다. 각 카드의 등장 월에 따라 실제로 선택할 수 있는 순서는 달라집니다. 기존 저장본의 업데이트와 전체 캠페인 진행은 확인하지 못했습니다.
+
+[rev009 단독 변경 이력](rev009/CHANGELOG.md) / [적 AI와 카드 검증 보고서](reports/ModReport_CoarseEnemyAIAndEncounters_rev009.md) / [설치 ZIP](rev009/AI_Encounter_Fixes_rev009.zip)
 
 ## rev008 — 선택받은 자의 지속 효과와 위태로운 갈망의 중첩 강화
 
@@ -15,7 +36,7 @@
 - **정예 어드밴트 저격수와 랩터.** 이제 실제로 쏠 병사의 명중률이 90%를 넘고, 그 사격으로 처치할 수 있거나 체력이 최대치의 40% 이하일 때 마무리 사격을 시도합니다. 적격 표적이 없으면 일반 공격 등 다음 행동을 평가합니다.
 - **정예 어드밴트 기동 지휘관.** 첫 행동의 근접 공격 차례에서 총검을 쓸 수 없으면 지급 망치를 시도합니다. 표식과 이동 등 앞선 선택은 원래 순서를 따릅니다.
 
-전설 난이도에서 위태로운 갈망을 켜고 저격수의 실제 처치, 랩터의 지정 표적 명중, 기동 지휘관의 망치 사용을 확인했습니다. 기존 편성의 일정 경계 검사 5,845건과 `ETP_` 추첨 10,044회가 기대와 일치했습니다. 전체 설치본 53개 파일 중 rev006과 달라진 파일은 `Config/XComAI.ini` 하나입니다. [rev007 단독 변경 이력](rev007/CHANGELOG.md) · [전술·편성 검증 보고서](reports/ModReport_CoarseEnemyAIAndEncounters_rev007.md) · [설치 ZIP](rev007/AI_Encounter_Fixes_rev007.zip)
+전설 난이도에서 위태로운 갈망을 켜고 저격수의 실제 처치, 랩터의 지정 표적 명중, 기동 지휘관의 망치 사용을 확인했습니다. 기존 편성의 일정 경계 검사 5,845건과 `ETP_` 추첨 10,044회가 기대와 일치했습니다. 전체 설치본 53개 파일 중 rev006과 달라진 파일은 `Config/XComAI.ini` 하나입니다. `rev007/CHANGELOG.md` · [전술·편성 검증 보고서](reports/ModReport_CoarseEnemyAIAndEncounters_rev007.md) · `rev007/AI_Encounter_Fixes_rev007.zip`
 
 ## rev006 — 범위 공격·치료·처형·반응 사격
 
@@ -85,6 +106,8 @@
 | rev006 | 53 | 2 | 4 | 0 | 363,733 | `6827e7fa8a3ea658cbd70d1b0dea2f3e46ee688dfd87573bc185fef9c2837e64` |
 | rev007 | 53 | 0 | 1 | 0 | 363,733 | `6827e7fa8a3ea658cbd70d1b0dea2f3e46ee688dfd87573bc185fef9c2837e64` |
 | rev008 | 63 | 10 | 4 | 0 | 441,057 | `ae9c8de89d67142c530c29eb0bf7cd855e5f398e5b1a74fc71083ede6935c454` |
+| rev009 | 66 | 3 | 5 | 0 | 465,076 | `fa4ed805491134d996c482a9c1252c992d8d5dd430ef1bcd436b0c86863c265e` |
+| rev010 | 67 | 1 | 10 | 0 | 490,249 | `37cfd5e1004b8712bf22143c07ef67c232c16b1f15d8d973abcdf271ff47347e` |
 
 <details>
 <summary>rev001의 추가·수정 파일 16개</summary>
@@ -215,7 +238,7 @@
 <details>
 <summary>rev007에서 수정한 파일 1개</summary>
 
-설치 ZIP의 `CoarseEnemyAIAndEncounters/`를 기준으로 한 경로입니다. [설치 ZIP](rev007/AI_Encounter_Fixes_rev007.zip)
+설치 ZIP의 `CoarseEnemyAIAndEncounters/`를 기준으로 한 경로입니다. `rev007/AI_Encounter_Fixes_rev007.zip`
 
 | 구분 | 버전 내 파일 |
 |---|---|
@@ -244,5 +267,44 @@
 | 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseDedicationChange.uc` |
 | 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseDedicationPower.uc` |
 | 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseTimeShiftDamage.uc` |
+
+</details>
+
+<details>
+<summary>rev009에서 수정한 파일 5개와 추가한 파일 3개</summary>
+
+설치 ZIP의 `CoarseEnemyAIAndEncounters/`를 기준으로 한 경로입니다. [설치 ZIP](rev009/AI_Encounter_Fixes_rev009.zip)
+
+| 구분 | 버전 내 파일 |
+|---|---|
+| 수정 | `Config/XComAI.ini` |
+| 수정 | `Script/CoarseEnemyAIAndEncounters.u` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningAttackCards.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningCardEffects.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Condition_CoarsePermanentPassive.uc` |
+| 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseAdaptiveEvolution.uc` |
+| 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseRageBait.uc` |
+| 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseUtilityAmmo.uc` |
+
+</details>
+
+<details>
+<summary>rev010에서 수정한 파일 10개와 추가한 파일 1개</summary>
+
+설치 ZIP의 `CoarseEnemyAIAndEncounters/`를 기준으로 한 경로입니다. [설치 ZIP](rev010/AI_Encounter_Fixes_rev010.zip)
+
+| 구분 | 버전 내 파일 |
+|---|---|
+| 수정 | `Script/CoarseEnemyAIAndEncounters.u` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningCardEffects.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningStatRolls.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningDoctrineRoll.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningPanicRoll.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningUnitRoll.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarseEncounters.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarsePortalCapture.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseSlipperyStalkers.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseZoisite.uc` |
+| 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseIceCold.uc` |
 
 </details>

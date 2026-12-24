@@ -1,0 +1,23 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+127,197,17040,1,1,16,4087,ChosenAssassinM3,ThrowGrenade,0,"2199,2185,2213,2178,2192,","2,2","8,11>8,11","False,False",eHit_Success
+127,197,17047,1,1,16,4087,ChosenAssassinM3,TPYChosenCommand,3952,,"2,2","8,11>8,11","False,False",eHit_Success
+127,197,17049,1,1,16,4087,ChosenAssassinM3,AssassinSlash_LW,2157,,"2,1","8,11>8,11","False,False",eHit_Success
+127,197,17058,1,1,16,4087,ChosenAssassinM3,BloodThirst_LW,4087,,"1,1","8,11>8,11","False,False",eHit_Success
+127,197,17060,1,1,16,4087,ChosenAssassinM3,ARFMKeystoneEuclase,4087,,"1,1","8,11>8,11","False,False",eHit_Success
+127,197,17062,1,1,16,4087,ChosenAssassinM3,StandardShot,2239,,"1,0","8,11>8,11","False,False",eHit_Success
+127,197,17082,1,1,16,4235,ChosenSniperM3,TrackingShot_LW,2185,,"2,2","14,16>14,16","False,False",eHit_Success
+127,197,17091,1,1,16,4235,ChosenSniperM3,ARFMLodestoneAdamite,2185,,"2,2","14,16>14,16","False,False",eHit_Success
+127,197,17094,1,1,16,4235,ChosenSniperM3,ThrowGrenade,0,"2206,2171,2199,2185,2213,2178,2192,","2,2","14,16>14,16","False,False",eHit_Success
+127,197,17106,1,1,16,4235,ChosenSniperM3,PistolStandardShot,2185,,"2,1","14,16>14,16","False,False",eHit_Crit
+127,197,17113,1,1,16,4235,ChosenSniperM3,ARFMLodestoneAdamite,2185,,"1,1","14,16>14,16","False,False",eHit_Success
+127,197,17116,1,1,16,4235,ChosenSniperM3,HunterRifleShot,2234,,"1,0","14,16>14,16","False,False",eHit_Crit
+127,197,17130,1,1,16,4373,ChosenWarlockM3,ChosenSummonFollowers,4373,,"2,2","14,18>14,18","False,False",eHit_Success
+127,197,17200,1,1,16,4373,ChosenWarlockM3,ThrowGrenade,0,"2206,2171,2199,2185,2213,2178,2192,","2,0","14,18>14,18","False,False",eHit_Success
+127,197,17498,2,2,16,4087,ChosenAssassinM3,PartingSilk,2237,,"2,0","7,10>11,9","False,False",eHit_Success
+127,197,17518,2,2,16,4235,ChosenSniperM3,TrackingShot_LW,2185,,"2,2","14,16>14,16","False,False",eHit_Success
+127,197,17524,2,2,16,4235,ChosenSniperM3,ARFMLodestoneAdamite,2185,,"2,2","14,16>14,16","False,False",eHit_Success
+127,197,17527,2,2,16,4235,ChosenSniperM3,TPYDuplicateUnit,4628,,"2,1","14,16>14,16","False,False",eHit_Success
+127,197,17557,2,2,16,4235,ChosenSniperM3,HunterRifleShot,2249,,"1,0","14,16>14,16","False,False",eHit_Crit
+127,197,17583,2,2,16,4373,ChosenWarlockM3,ShieldAllyM3,4600,,"2,2","14,18>14,18","False,False",eHit_Success
+127,197,17601,2,2,16,4373,ChosenWarlockM3,StandardMove,0,,"2,1","14,22>15,28","False,False",eHit_Success
+127,197,17602,2,2,16,4373,ChosenWarlockM3,StandardShot,2244,,"1,0","15,28>15,28","False,False",eHit_Graze

@@ -1,0 +1,15 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+168,175,570,1,1,16,3858,AdvTrooperM1,StandardShot,2150,,"2,0","10,20>10,20","False,False",eHit_Success
+169,179,787,1,1,16,3915,AdvPriestM3,StandardMove,0,,"2,1","6,21>8,27","False,False",eHit_Success
+169,179,788,1,1,16,3915,AdvPriestM3,ARFMPYP_TimeShift,2234,,"1,0","8,27>8,27","False,False",eHit_Success
+171,181,1255,1,1,16,4050,AdvPriestM3,StandardMove,0,,"2,1","6,21>8,27","False,False",eHit_Success
+172,175,1510,1,1,16,4117,AdvPriestM3,StandardShot,2150,,"2,0","6,21>6,21","False,False",eHit_Graze
+172,175,1519,1,1,16,4183,AdvTrooperM1,StandardShot,2150,,"2,0","10,20>10,20","False,False",eHit_Graze
+173,178,1789,1,1,16,4226,AdvPriestM3,StandardMove,0,,"2,1","6,21>8,27","False,False",eHit_Success
+173,178,1790,1,1,16,4226,AdvPriestM3,StandardShot,2164,,"1,0","8,27>8,27","False,False",eHit_Success
+173,178,1799,1,1,16,4294,AdvTrooperM1,StandardShot,2150,,"2,0","10,20>10,20","False,False",eHit_Crit
+174,175,2033,1,1,16,4338,AdvPriestM3,StandardShot,2150,,"2,0","6,21>6,21","False,False",eHit_Crit
+175,178,2307,1,1,16,4479,AdvTrooperM1,StandardShot,2150,,"2,0","10,20>10,20","False,False",eHit_Success
+176,179,2607,1,1,16,4521,AdvPriestM3,StandardMove,0,,"2,1","6,21>7,27","False,False",eHit_Success
+176,179,2608,1,1,16,4521,AdvPriestM3,ARFMPYP_TimeShift,2150,,"1,0","7,27>7,27","False,False",eHit_Success
+176,179,2632,1,1,16,4594,AdvTrooperM1,StandardShot,2150,,"2,0","10,20>10,20","False,False",eHit_Success

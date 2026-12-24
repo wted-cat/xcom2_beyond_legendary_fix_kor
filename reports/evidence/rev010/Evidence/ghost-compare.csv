@@ -1,0 +1,13 @@
+﻿실행,배치,기계 표적,사용 가능 상태,행동력 있는 행동,같은 표적 시전,진영 8에서 16,기대
+EarlierGhost,270,3864,"AA_Success,1","StandardMove,SpectreMoveBegin,SpectreMoveEnd,StandardShot",False,False,True
+EarlierGhost,271,3969,"AA_CoolingDown,0",StandardShot,False,False,False
+EarlierGhost,272,,"AA_NoTargets,0",StandardShot,False,False,False
+EarlierGhost,273,4116,,StandardShot,False,False,False
+EarlierGhost,274,4209,"AA_Success,1",StandardShot,False,False,True
+EarlierGhost,275,4300,"AA_Success,1",Horror,False,False,True
+Focus,270,4232,"AA_Success,1",ARFMPYP_GhostSignal,True,True,True
+Focus,271,4343,"AA_CoolingDown,0",StandardShot,False,False,False
+Focus,272,,"AA_NoTargets,0",StandardShot,False,False,False
+Focus,273,4496,,"Vanish,StandardMove",False,False,False
+Focus,274,4619,"AA_Success,1",ARFMPYP_GhostSignal,True,True,True
+Focus,275,4757,"AA_Success,1",ARFMPYP_GhostSignal,True,True,True

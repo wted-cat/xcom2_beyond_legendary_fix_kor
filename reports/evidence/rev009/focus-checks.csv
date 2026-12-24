@@ -1,0 +1,53 @@
+﻿항목,근거 배치 또는 파일,기대,관측,일치
+"완료한 배치, 전설·위태로운 갈망·시드","R6 WORLD, R9 SEED","(32, True, True)","(32, True, True)",True
+효과 일치,Focus/attacks.csv,"[89, 89]","[89, 89]",True
+방어구 파쇄,Focus/armor.csv,"[147, 147, 42]","[147, 147, 42]",True
+보조 장비,Focus/supplies.csv,"[12, 12]","[12, 12]",True
+duplicate_passive,Focus/passives.csv,[],[],True
+changed_on_repeat,Focus/passives.csv,[],[],True
+수정 전후 같은 26회 중 일치한 건수,Base4/attacks.csv,"[26, 16]","[26, 16]",True
+수정 전후 같은 26회 중 일치한 건수,FieldA/attacks.csv,"[26, 26]","[26, 26]",True
+기절 단독 발동 판정,Focus/attacks.csv,64,64,True
+조준·기동·탐지 내부 수치 차이,281 Faceless first,"(67, 4, 6)","(67, 4, 6)",True
+조준·기동·탐지 내부 수치 차이,281 Faceless repeat,"(67, 4, 6)","(67, 4, 6)",True
+조준·기동·탐지 내부 수치 차이,282 Faceless first,"(67, 4, 6)","(67, 4, 6)",True
+조준·기동·탐지 내부 수치 차이,282 Faceless repeat,"(67, 4, 6)","(67, 4, 6)",True
+조준·기동·탐지 내부 수치 차이,283 Sectoid first,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,283 Sectoid repeat,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,284 Sectoid first,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,284 Sectoid repeat,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,285 Viper first,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,285 Viper repeat,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,286 Viper first,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,286 Viper repeat,"(0, 0, 6)","(0, 0, 6)",True
+조준·기동·탐지 내부 수치 차이,288 Civilian first,"(0, 0, 4)","(0, 0, 4)",True
+조준·기동·탐지 내부 수치 차이,288 Civilian repeat,"(0, 0, 4)","(0, 0, 4)",True
+첫 부여와 같은 유닛 재실행,281 Officer,"['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']","['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']",True
+첫 부여와 같은 유닛 재실행,282 Officer,"['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']","['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']",True
+첫 부여와 같은 유닛 재실행,283 Trooper,"['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']","['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']",True
+추가 수류탄·조끼 유지,283,"[True, True]","[True, True]",True
+첫 부여와 같은 유닛 재실행,284 Trooper,"['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']","['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']",True
+추가 수류탄·조끼 유지,284,"[True, True]","[True, True]",True
+첫 부여와 같은 유닛 재실행,285 Muton,"['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']","['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']",True
+첫 부여와 같은 유닛 재실행,286 Muton,"['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']","['AA_Success,AA_Success,', 'AA_DuplicateEffectIgnored,AA_DuplicateEffectIgnored,']",True
+페이스리스 피해 기록 없음·동종·이종,R9 ADAPTDR,"[['281', '1', '0.0000', '-2.0000', '0.0000'], ['282', '1', '0.0000', '-2.0000', '0.0000'], ['285', '1', '0.0000', '-2.0000', '0.0000'], ['286', '1', '0.0000', '-2.0000', '0.0000']]","[['281', '1', '0.0000', '-2.0000', '0.0000'], ['282', '1', '0.0000', '-2.0000', '0.0000'], ['285', '1', '0.0000', '-2.0000', '0.0000'], ['286', '1', '0.0000', '-2.0000', '0.0000']]",True
+"방패병만 해골 채굴 차단, 일반 사격 허용",R9 HIT,"[['280', 'True', 'True'], ['281', 'True', 'True'], ['282', 'True', 'True'], ['283', 'True', 'True'], ['284', 'True', 'True'], ['285', 'False', 'True'], ['286', 'False', 'True']]","[['280', 'True', 'True'], ['281', 'True', 'True'], ['282', 'True', 'True'], ['283', 'True', 'True'], ['284', 'True', 'True'], ['285', 'False', 'True'], ['286', 'False', 'True']]",True
+기절 면역과 대조 효과,R9 DAY,"[['289', 'True', 'False']]","[['289', 'True', 'False']]",True
+근접 판정 전후 명중·치명타 보정,R9 ULTRA,"[['290', '0', '0', '0'], ['290', '1', '80', '80']]","[['290', '0', '0', '0'], ['290', '1', '80', '80']]",True
+"생존한 경우 체력 3, 재발동 없음",Focus/survive.csv,"(128, 0)","(128, 0)",True
+AI 1회 발동·동일 기계의 진영 전환,270,"(1, 1, True)","(1, 1, True)",True
+AI 1회 발동·동일 기계의 진영 전환,274,"(1, 1, True)","(1, 1, True)",True
+AI 1회 발동·동일 기계의 진영 전환,275,"(1, 1, True)","(1, 1, True)",True
+다음 행동으로 전환,271,"(True, True, False)","(True, True, False)",True
+다음 행동으로 전환,272,"(True, True, False)","(True, True, False)",True
+다음 행동으로 전환,273,"(True, True, False)","(True, True, False)",True
+시간 이동 불가 뒤 다른 행동,176,"(True, True)","(True, True)",True
+시간 이동 불가 뒤 다른 행동,178,"(True, True)","(True, True)",True
+시간 이동 불가 뒤 다른 행동,185,"(True, True)","(True, True)",True
+정신 공격과 재사용 대기,263,['Mindspin'],['Mindspin'],True
+정신 공격과 재사용 대기,264,['Mindspin'],['Mindspin'],True
+정신 공격과 재사용 대기,265,['StandardShot'],['StandardShot'],True
+지정 분기,82,[],[],True
+지정 분기,83,['StandardShot'],['StandardShot'],True
+지정 분기,84,['StandardMelee'],['StandardMelee'],True
+지정 분기,85,['MarkTarget'],['MarkTarget'],True

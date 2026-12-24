@@ -1,0 +1,14 @@
+Init: Version: 8917
+[0084.27] X2WOTCCommunityHighlander:   X2WOTCCommunityHighlander -- v1.32.1
+[0084.27] X2WOTCCommunityHighlander:   Core -- v1.32.1
+[0084.27] X2WOTCCommunityHighlander:   Engine -- v1.32.1
+[0084.27] X2WOTCCommunityHighlander:   XComGame -- v1.32.1
+[0084.27] X2WOTCCommunityHighlander:   DLC_2 -- v1.32.1 (27d477)
+[0112.34] Log: Bringing World XComShell_Slums_Night.TheWorld up for play (0) at 2026.12.24-21.01.48
+[0129.14] ScriptLog: BronzeScore:'80000', HighScore:'80000'
+[0129.14] ScriptLog: BronzeScore:'110000', HighScore:'110000'
+[0129.14] ScriptLog: BronzeScore:'100000', HighScore:'100000'
+[0129.14] ScriptLog: BronzeScore:'90000', HighScore:'90000'
+[0131.14] ScriptLog: TEN|READ|False
+[0131.14] ScriptLog: R6|FINISHED|0|0
+[0132.75] Exit: Preparing to exit.

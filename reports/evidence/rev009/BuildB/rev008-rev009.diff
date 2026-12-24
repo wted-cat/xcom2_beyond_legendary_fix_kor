@@ -1,0 +1,338 @@
+--- rev008/Config/XComAI.ini
++++ rev009/Config/XComAI.ini
+@@ -630,4 +630,14 @@
+ +Behaviors=(BehaviorName=IsAbilityAvailable-AHWShinanimMercy2, NodeType=Condition)
+ +Behaviors=(BehaviorName=SetTargetStack-AHWShinanimMercy2, NodeType=Action)
+ +Behaviors=(BehaviorName=HasValidTarget-AHWShinanimMercy2, NodeType=Condition)
+ +Behaviors=(BehaviorName=SelectAbility-AHWShinanimMercy2, NodeType=Action)
++
++; Horror and Ghost Signal can be equipped together. Keep the normal selector intact if no machine can be targeted.
++-Behaviors=(BehaviorName=VisibleSpectreBranch, NodeType=Sequence, Child[0]=NotAffectedByVanish, Child[1]=SpectreVisibleSelector)
+++Behaviors=(BehaviorName=VisibleSpectreBranch, NodeType=Sequence, Child[0]=NotAffectedByVanish, Child[1]=CoarseVisibleSpectreSelector)
+++Behaviors=(BehaviorName=CoarseVisibleSpectreSelector, NodeType=Selector, Child[0]=CoarseTryGhostSignal, Child[1]=SpectreVisibleSelector)
+++Behaviors=(BehaviorName=CoarseTryGhostSignal, NodeType=Sequence, Child[0]=IsAbilityAvailable-ARFMPYP_GhostSignal, Child[1]=SetTargetStack-ARFMPYP_GhostSignal, Child[2]=GenericSelectTargetRandomly, Child[3]=HasValidTarget-ARFMPYP_GhostSignal, Child[4]=SelectAbility-ARFMPYP_GhostSignal)
+++Behaviors=(BehaviorName=IsAbilityAvailable-ARFMPYP_GhostSignal, NodeType=Condition)
+++Behaviors=(BehaviorName=SetTargetStack-ARFMPYP_GhostSignal, NodeType=Action)
+++Behaviors=(BehaviorName=HasValidTarget-ARFMPYP_GhostSignal, NodeType=Condition)
+++Behaviors=(BehaviorName=SelectAbility-ARFMPYP_GhostSignal, NodeType=Action)
+--- rev008/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningAttackCards.uc
++++ rev009/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningAttackCards.uc
+@@ -6,8 +6,9 @@
+ 	local array<X2AbilityTemplate> Variants;
+ 	local X2AbilityTemplate Ability;
+ 	local name Id;
+ 
++	Names.AddItem('ScythingClaws');
+ 	Names.AddItem('PsiBombStage1');
+ 	Names.AddItem('Vanish');
+ 	Names.AddItem('DevastatingPunch');
+ 	Names.AddItem('AHWMagnaDevastatingPunch');
+@@ -24,8 +25,11 @@
+ 		foreach Variants(Ability)
+ 		{
+ 			switch (Id)
+ 			{
++			case 'ScythingClaws':
++				AddClawCard(Ability);
++				break;
+ 			case 'PsiBombStage1':
+ 				AddBombCards(Ability);
+ 				break;
+ 			case 'Vanish':
+@@ -118,8 +122,9 @@
+ static private function AddBombCards(X2AbilityTemplate Ability)
+ {
+ 	local ARFM_Condition_UnitTeam Team;
+ 	local X2Effect Effect;
++	local X2Effect_PersistentStatChange Disoriented;
+ 
+ 	Team = new class'ARFM_Condition_UnitTeam';
+ 	Team.DoNotAffectAlien = true;
+ 	Team.DoNotAffectXCom = false;
+@@ -136,13 +141,57 @@
+ 		Effect.TargetConditions.AddItem(CardGate('ARFMPYP_GrailCurse'));
+ 		Effect.TargetConditions.AddItem(Team);
+ 		Ability.AddMultiTargetEffect(Effect);
+ 	}
++	// Each choice has its own condition. The two older bomb effects can coexist with any one of them.
++	if (!HasEffectForCard(Ability.AbilityMultiTargetEffects, class'X2Effect_Blind', 'ARFMPYP_CodiceBlind'))
++	{
++		Effect = class'X2Effect_Blind'.static.CreateBlindEffect(2, 0.67);
++		Effect.TargetConditions.AddItem(CardGate('ARFMPYP_CodiceBlind'));
++		Effect.TargetConditions.AddItem(Team);
++		Ability.AddMultiTargetEffect(Effect);
++	}
++	if (!HasEffectForCard(Ability.AbilityMultiTargetEffects, class'X2Effect_PersistentStatChange', 'ARFMPYP_CodiceDiscord'))
++	{
++		Disoriented = class'X2StatusEffects'.static.CreateDisorientedStatusEffect();
++		Disoriented.iNumTurns = 2;
++		Disoriented.TargetConditions.AddItem(CardGate('ARFMPYP_CodiceDiscord'));
++		Disoriented.TargetConditions.AddItem(Team);
++		Ability.AddMultiTargetEffect(Disoriented);
++	}
++	if (!HasEffectForCard(Ability.AbilityMultiTargetEffects, class'X2Effect_Stunned', 'ARFMPYP_CodiceStun'))
++	{
++		Effect = class'X2StatusEffects'.static.CreateStunnedStatusEffect(2, 20, false);
++		Effect.TargetConditions.AddItem(CardGate('ARFMPYP_CodiceStun'));
++		Effect.TargetConditions.AddItem(Team);
++		Ability.AddMultiTargetEffect(Effect);
++	}
++
+ 	if (Ability.PostActivationEvents.Find('ARFMPsiBombActivated') == INDEX_NONE)
+ 	{
+ 		Ability.PostActivationEvents.AddItem('ARFMPsiBombActivated');
+ 	}
+ }
++
++static private function AddClawCard(X2AbilityTemplate Ability)
++{
++	local ARFM_Condition_UnitTeam Team;
++	local X2Effect_Persistent Bleed;
++
++	if (HasEffectForCard(Ability.AbilityMultiTargetEffects, class'X2Effect_Persistent', 'ARFMPYP_FacelessBleed'))
++	{
++		return;
++	}
++
++	Team = new class'ARFM_Condition_UnitTeam';
++	Team.DoNotAffectAlien = true;
++	Team.DoNotAffectXCom = false;
++	Bleed = class'X2StatusEffects'.static.CreateBleedingStatusEffect(3, 2);
++	Bleed.TargetConditions.AddItem(CardGate('ARFMPYP_FacelessBleed'));
++	Bleed.TargetConditions.AddItem(Team);
++	Ability.AddMultiTargetEffect(Bleed);
++}
++
+ 
+ static private function AddVanishHeal(X2AbilityTemplate Ability)
+ {
+ 	local X2Effect_ApplyMedikitHeal Heal;
+--- rev008/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningCardEffects.uc
++++ rev009/Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningCardEffects.uc
+@@ -36,8 +36,14 @@
+ 	ReplaceCardEffect(Manager, 'ARFMPYP_DemocracyLiberates', class'ARFM_Effect_DemocracyLiberates', class'X2Effect_CoarseDemocracyLiberates');
+ 	ReplaceCardEffect(Manager, 'ARFMPYP_DemocracyUnifies', class'ARFM_Effect_DemocracyUnifies', class'X2Effect_CoarseDemocracyUnifies');
+ 	ReplaceCardEffect(Manager, 'EnergyShield', class'ARFM_Effect_Beaglebusting', class'X2Effect_CoarseEnergyShield', true);
+ 	ReplaceCardEffect(Manager, 'EnergyShieldMk3', class'ARFM_Effect_Beaglebusting', class'X2Effect_CoarseEnergyShield', true);
++	ReplaceCardEffect(Manager, 'ARFMPYP_RageBait', class'ARFM_Effect_RageBait', class'X2Effect_CoarseRageBait');
++	ReplaceCardEffect(Manager, 'ARFMPYP_AdaptiveEvolution', class'ARFM_Effect_AdaptiveEvolution', class'X2Effect_CoarseAdaptiveEvolution');
++	InstallUtilityBonuses(Manager);
++	ReplaceCardEffect(Manager, 'ARFMPYP_OfficerRollout', class'ARFM_Effect_TwoPointsImmune', class'X2Effect_Persistent');
++	ReplaceCardEffect(Manager, 'ARFMPYP_PriestRollout', class'ARFM_Effect_TwoPointsImmune', class'X2Effect_Persistent');
++	ReplaceCardEffect(Manager, 'ARFMPYP_TrooperRollout', class'ARFM_Effect_TwoPointsImmune', class'X2Effect_Persistent');
+ 	class'CHHelpers'.static.GetCDO().AddAdjustArmorMitigationCallback(AdjustYearningArmor, 0);
+ 	ReplaceCardEffect(Manager, 'ARFMPYP_SectoidPsi', class'ARFM_Effect_AimAugment', class'ARFM_Effect_RollAugment');
+ 	ReplaceCardEffect(Manager, 'ARFMPYP_LancerStun', class'ARFM_Effect_AimAugment', class'ARFM_Effect_RollAugment');
+ 	ReplaceCardEffect(Manager, 'ARFMPYP_BerserkerRoll', class'ARFM_Effect_AimAugment', class'ARFM_Effect_RollAugment');
+@@ -187,8 +193,38 @@
+ 		ShotModifiers.AddItem(Modifier);
+ 	}
+ }
+ 
++static private function InstallUtilityBonuses(X2AbilityTemplateManager Manager)
++{
++	local array<name> Names;
++	local name Id;
++	local array<X2AbilityTemplate> Variants;
++	local X2AbilityTemplate Ability;
++	local X2Effect Bonus;
++	local int Index;
++
++	Names.AddItem('ARFMPYP_OfficerItems');
++	Names.AddItem('ARFMPYP_TrooperItems');
++	Names.AddItem('ARFMPYP_MutonItems');
++	foreach Names(Id)
++	{
++		Variants.Length = 0;
++		Manager.FindAbilityTemplateAllDifficulties(Id, Variants);
++		foreach Variants(Ability)
++		{
++			for (Index = 0; Index < Ability.AbilityTargetEffects.Length; ++Index)
++			{
++				Bonus = Ability.AbilityTargetEffects[Index];
++				if (Bonus != none && Bonus.Class == class'ARFM_Effect_UtilityAmmo')
++				{
++					Ability.AbilityTargetEffects[Index] = new(Ability) class'X2Effect_CoarseUtilityAmmo'(Bonus);
++				}
++			}
++		}
++	}
++}
++
+ static private function ReplaceCardEffect(X2AbilityTemplateManager Manager, name AbilityName, class<X2Effect_Persistent> OriginalClass, class<X2Effect_Persistent> ReplacementClass, optional bool MultiTarget)
+ {
+ 	local array<X2AbilityTemplate> Variants;
+ 	local X2AbilityTemplate Ability;
+@@ -257,19 +293,28 @@
+ {
+ 	local XComGameState_Unit Target;
+ 	local int Reduction;
+ 
++	if (ArmorShred <= 0 && (WeaponDamage <= 0 || ArmorMitigation <= 0 || ArmorPiercing >= ArmorMitigation))
++	{
++		return EHLDR_NoInterrupt;
++	}
++	if (NewGameState != none)
++	{
++		Target = XComGameState_Unit(NewGameState.GetGameStateForObjectID(ApplyEffectParams.TargetStateObjectRef.ObjectID));
++	}
++	if (Target == none)
++	{
++		Target = XComGameState_Unit(`XCOMHISTORY.GetGameStateForObjectID(ApplyEffectParams.TargetStateObjectRef.ObjectID));
++	}
++	// The damage event already includes this hit. Limit incoming shred once, before the engine records it.
++	if (ArmorShred > 0 && Target != none && Target.IsUnitAffectedByEffectName(class'ARFM_Effect_TwoPointsImmune'.default.EffectName))
++	{
++		ArmorShred = Min(ArmorShred, Max(0, int(Target.GetCurrentStat(eStat_ArmorMitigation)) / 2 - Target.Shredded));
++	}
+ 	if (WeaponDamage <= 0 || ArmorMitigation <= 0 || ArmorPiercing >= ArmorMitigation)
+ 	{
+ 		return EHLDR_NoInterrupt;
+-	}
+-	if (NewGameState != none)
+-	{
+-		Target = XComGameState_Unit(NewGameState.GetGameStateForObjectID(ApplyEffectParams.TargetStateObjectRef.ObjectID));
+-	}
+-	if (Target == none)
+-	{
+-		Target = XComGameState_Unit(`XCOMHISTORY.GetGameStateForObjectID(ApplyEffectParams.TargetStateObjectRef.ObjectID));
+ 	}
+ 	if (Target != none && Target.IsUnitAffectedByEffectName(class'ARFM_Effect_Battleborn'.default.EffectName))
+ 	{
+ 		// The engine has already resolved weapon, ammo, upgrades, effects and armor-bypass here.
+--- rev008/Src/CoarseEnemyAIAndEncounters/Classes/X2Condition_CoarsePermanentPassive.uc
++++ rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2Condition_CoarsePermanentPassive.uc
+@@ -15,11 +15,13 @@
+ 		return 'AA_Success';
+ 	}
+ 	foreach Unit.AffectedByEffects(Ref)
+ 	{
+-		// Only a previously submitted activation counts. All effects of the first activation may run together.
++		// History also exposes objects created in the pending ability state.
++		// A marker just added to this target must not block the remaining effects of the same activation.
+ 		Effect = XComGameState_Effect(`XCOMHISTORY.GetGameStateForObjectID(Ref.ObjectID));
+-		if (Effect != none && !Effect.bRemoved && Effect.ApplyEffectParameters.SourceStateObjectRef.ObjectID == Unit.ObjectID
++		if (Effect != none && !Effect.bRemoved && Effect.GetParentGameState() != Unit.GetParentGameState()
++			&& Effect.ApplyEffectParameters.SourceStateObjectRef.ObjectID == Unit.ObjectID
+ 			&& Effect.ApplyEffectParameters.TargetStateObjectRef.ObjectID == Unit.ObjectID
+ 			&& Effect.ApplyEffectParameters.EffectRef.SourceTemplateName == AbilityName
+ 			&& Effect.ApplyEffectParameters.EffectRef.LookupType == TELT_AbilityTargetEffects
+ 			&& Effect.ApplyEffectParameters.EffectRef.TemplateEffectLookupArrayIndex == PermanentIndex)
+--- rev008/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseAdaptiveEvolution.uc
++++ rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseAdaptiveEvolution.uc
+@@ -0,0 +1,61 @@
++class X2Effect_CoarseAdaptiveEvolution extends ARFM_Effect_AdaptiveEvolution;
++
++function RegisterForEvents(XComGameState_Effect EffectGameState)
++{
++	local XComGameState_Unit Unit;
++	local Object Listener;
++
++	// XComGameState_Effect.OnUnitAttacked removes limited-use damage immunities.
++	// This passive needs a counter, including misses, without expiring after the next self buff.
++	Listener = EffectGameState;
++	Unit = XComGameState_Unit(`XCOMHISTORY.GetGameStateForObjectID(EffectGameState.ApplyEffectParameters.TargetStateObjectRef.ObjectID));
++	if (Unit != none)
++	{
++		`XEVENTMGR.RegisterForEvent(Listener, 'UnitAttacked', CountHostileAttack, ELD_OnStateSubmitted, , Unit, , EffectGameState);
++	}
++}
++
++static private function EventListenerReturn CountHostileAttack(Object EventData, Object EventSource, XComGameState GameState, name EventID, Object CallbackData)
++{
++	local XComGameState_Unit Unit, Attacker;
++	local XComGameStateContext_Ability Context;
++	local XComGameState_Effect Effect;
++	local XComGameState Pending;
++
++	Unit = XComGameState_Unit(EventSource);
++	Effect = XComGameState_Effect(CallbackData);
++	if (Unit == none || GameState == none || Effect == none || Unit.ObjectID != Effect.ApplyEffectParameters.TargetStateObjectRef.ObjectID)
++	{
++		return ELR_NoInterrupt;
++	}
++
++	Context = XComGameStateContext_Ability(GameState.GetContext());
++	if (Context == none || Context.InputContext.SourceObject.ObjectID == Unit.ObjectID || Context.InterruptionStatus == eInterruptionStatus_Interrupt)
++	{
++		return ELR_NoInterrupt;
++	}
++	Attacker = XComGameState_Unit(`XCOMHISTORY.GetGameStateForObjectID(Context.InputContext.SourceObject.ObjectID));
++	Effect = XComGameState_Effect(`XCOMHISTORY.GetGameStateForObjectID(Effect.ObjectID));
++	if (Attacker == none || !Unit.IsEnemyUnit(Attacker) || Effect == none || Effect.bRemoved)
++	{
++		return ELR_NoInterrupt;
++	}
++
++	Pending = class'XComGameStateContext_ChangeContainer'.static.CreateChangeState("Count attack for Adaptive Evolution");
++	Effect = XComGameState_Effect(Pending.ModifyStateObject(class'XComGameState_Effect', Effect.ObjectID));
++	++Effect.AttacksReceived;
++	`TACTICALRULES.SubmitGameState(Pending);
++	return ELR_NoInterrupt;
++}
++
++function float GetPreDefaultDefendingDamageModifier_CH(XComGameState_Effect EffectState, XComGameState_Unit SourceUnit, XComGameState_Unit TargetUnit, XComGameState_Ability AbilityState, const out EffectAppliedData ApplyEffectParameters, float CurrentDamage, X2Effect_ApplyWeaponDamage WeaponDamageEffect, XComGameState NewGameState)
++{
++	// A wounded spawn may have no prior damage record. The parent reads that record and the attacking ability.
++	if (EffectState == none || TargetUnit == none || TargetUnit.DamageResults.Length == 0
++		|| AbilityState == none || WeaponDamageEffect == none || CurrentDamage <= 0)
++	{
++		return 0;
++	}
++
++	return super.GetPreDefaultDefendingDamageModifier_CH(EffectState, SourceUnit, TargetUnit, AbilityState, ApplyEffectParameters, CurrentDamage, WeaponDamageEffect, NewGameState);
++}
+--- rev008/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseRageBait.uc
++++ rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseRageBait.uc
+@@ -0,0 +1,21 @@
++class X2Effect_CoarseRageBait extends ARFM_Effect_RageBait;
++
++function bool PreDeathCheck(XComGameState NewGameState, XComGameState_Unit UnitState, XComGameState_Effect EffectState)
++{
++	local UnitValue Used;
++
++	if (UnitState == none || (UnitState.GetUnitValue(default.RageBaited, Used) && Used.fValue > 0))
++	{
++		return false;
++	}
++
++	// SYNC_RAND_STATIC(100) yields 0..99. The parent would also roll and accept the threshold itself.
++	if (`SYNC_RAND_STATIC(100) >= class'ARFM_Effect_RageBait'.default.RagebaitChance)
++	{
++		return false;
++	}
++
++	UnitState.SetCurrentStat(eStat_HP, 3);
++	UnitState.SetUnitFloatValue(default.RageBaited, 1, eCleanup_BeginTacticalChain);
++	return true;
++}
+--- rev008/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseUtilityAmmo.uc
++++ rev009/Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseUtilityAmmo.uc
+@@ -0,0 +1,27 @@
++class X2Effect_CoarseUtilityAmmo extends ARFM_Effect_UtilityAmmo;
++
++simulated protected function OnEffectAdded(const out EffectAppliedData ApplyEffectParameters, XComGameState_BaseObject kNewTargetState, XComGameState NewGameState, XComGameState_Effect NewEffectState)
++{
++	local XComGameState_Unit Unit;
++	local XComGameState_Item Item;
++	local array<XComGameState_Item> Items;
++
++	Unit = XComGameState_Unit(kNewTargetState);
++	if (Unit == none || NewGameState == none)
++	{
++		return;
++	}
++
++	// The utility slot can hold a vest and several grenades. Grant the configured bonus once per unit.
++	// Calling the parent's single-slot lookup as well could give the same grenade a second bonus.
++	Items = Unit.GetAllItemsInSlot(eInvSlot_Utility, NewGameState);
++	foreach Items(Item)
++	{
++		if (Item != none && !Item.bMergedOut && Item.Ammo > 0 && X2GrenadeTemplate(Item.GetMyTemplate()) != none)
++		{
++			Item = XComGameState_Item(NewGameState.ModifyStateObject(Item.Class, Item.ObjectID));
++			Item.Ammo += class'ARFM_Effect_UtilityAmmo'.default.ARFM_SITREP_UtilityAmmo;
++			return;
++		}
++	}
++}

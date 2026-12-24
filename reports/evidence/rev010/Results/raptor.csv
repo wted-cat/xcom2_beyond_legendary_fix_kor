@@ -1,0 +1,6 @@
+﻿배치,랩터,체력 1 표적,명중,대기,사용 상태,판정,행동
+139,3846,2157,89,0,AA_CannotAfford_ActionPoints,BTS_FAILURE,[]
+140,3916,2157,90,0,AA_CannotAfford_ActionPoints,BTS_FAILURE,[]
+141,3982,2157,91,0,AA_CannotAfford_ActionPoints,BTS_SUCCESS,"[('927', 'StandardShot', '2157')]"
+142,4045,2164,100,0,AA_CannotAfford_ActionPoints,BTS_FAILURE,"[('1147', 'RaptorPsiStrike', '2164')]"
+143,4107,2164,100,6,AA_CoolingDown,BTS_FAILURE,"[('1375', 'StandardMove', '0')]"

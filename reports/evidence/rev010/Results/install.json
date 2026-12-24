@@ -1,0 +1,19 @@
+{
+ "zip": "0a5178b7d8057cebee5efeb0179f3cb72e70be0f7f7fa5c63f63a8c2af22e289",
+ "package": "37cfd5e1004b8712bf22143c07ef67c232c16b1f15d8d973abcdf271ff47347e",
+ "sourceCount": 53,
+ "files": 67,
+ "delta": [
+  "Script/CoarseEnemyAIAndEncounters.u",
+  "Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningCardEffects.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningStatRolls.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningDoctrineRoll.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningPanicRoll.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2AbilityToHitCalc_CoarseYearningUnitRoll.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarseEncounters.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarsePortalCapture.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseIceCold.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseSlipperyStalkers.uc",
+  "Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseZoisite.uc"
+ ]
+}

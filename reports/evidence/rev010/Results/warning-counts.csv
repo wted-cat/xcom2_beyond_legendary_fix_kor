@@ -1,0 +1,19 @@
+﻿실행,SpawnDistributionLists 읽기 오류,MissionSchedules 읽기 오류,ConfigurableEncounters 읽기 오류,DLC_2 미로드,LWOTC 추가 요구,Coarse 또는 ARFM ScriptWarning
+BeforePay,376,0,0,0,0,0
+MainB,0,0,0,0,0,0
+LiveB,376,0,0,0,0,0
+Edge,376,0,0,0,0,0
+ReducedNative,304,0,0,0,0,0
+Reduced,304,0,0,0,0,0
+DromeOff,368,0,0,0,0,0
+LoadPrior,188,0,0,0,0,0
+Saved09,376,0,0,0,0,0
+Reopen09,376,0,0,0,0,0
+Reopen10,376,0,0,0,0,0
+Seven,0,0,0,1,0,0
+OnlySeven,0,0,0,1,0,0
+WithDependencies,0,0,0,0,1,0
+ReleaseLaunch,188,0,0,0,0,0
+CleanCardAndGear,376,0,0,0,0,0
+PriestPath,376,0,0,0,0,0
+WithRequirements,0,0,0,0,0,0

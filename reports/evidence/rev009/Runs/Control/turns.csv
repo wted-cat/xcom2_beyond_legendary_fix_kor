@@ -1,0 +1,14 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+94,270,541,1,1,16,3822,SpectreM2,StandardMove,0,,"2,1","11,26>13,24","False,False",eHit_Success
+94,270,542,1,1,16,3822,SpectreM2,SpectreMoveBegin,3822,,"1,1","13,24>13,24","False,False",eHit_Success
+94,270,543,1,1,16,3822,SpectreM2,SpectreMoveEnd,3822,,"1,1","13,24>13,24","False,False",eHit_Success
+94,270,544,1,1,16,3822,SpectreM2,StandardShot,2164,,"1,0","13,24>13,24","False,False",eHit_Success
+95,271,775,1,1,16,3931,SpectreM2,StandardShot,2185,,"2,0","9,27>9,27","False,False",eHit_Success
+96,272,1009,1,1,16,4043,SpectreM2,StandardShot,2178,,"2,0","9,27>9,27","False,False",eHit_Success
+97,273,1256,1,1,16,4096,SpectreM2,Vanish,4096,,"2,1","9,27>9,27","False,False",eHit_Success
+97,273,1272,1,1,16,4096,SpectreM2,StandardMove,0,,"1,0","11,27>15,24","False,False",eHit_Success
+98,274,1518,1,1,16,4201,SpectreM2,StandardMove,0,,"2,1","11,27>13,24","False,False",eHit_Success
+98,274,1519,1,1,16,4201,SpectreM2,SpectreMoveBegin,4201,,"1,1","13,24>13,24","False,False",eHit_Success
+98,274,1520,1,1,16,4201,SpectreM2,SpectreMoveEnd,4201,,"1,1","13,24>13,24","False,False",eHit_Success
+98,274,1521,1,1,16,4201,SpectreM2,StandardShot,2164,,"1,0","13,24>13,24","False,False",eHit_Crit
+99,275,1765,1,1,16,4293,SpectreM2,StandardShot,2185,,"2,0","9,27>9,27","False,False",eHit_Success

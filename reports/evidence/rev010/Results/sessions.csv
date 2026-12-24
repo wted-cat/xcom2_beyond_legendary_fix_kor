@@ -1,0 +1,19 @@
+﻿실행,조건과 결과,시험본과 파일이 일치한 버전,활성 목록,수정본 활성 지정,시험 모듈,비활성 로그,CASE 기록 수,CASEFINISHED 기록 수,연출 대기 해제 호출,비정상 종료 표식,셸 진입 기록,계측 종료 표시,전장 시드,원시 로그 SHA256
+BeforePay,"009 비교, 직접 판정과 적 턴",009,기존 목록,별도 확인,Ten01,0,3,3,3,0,True,True,-1945994411,de2cead7b42932ce7c67980810688acde97ee9c4199953860d58558def215413
+MainB,"시험 무효, 활성 목록 형식 오류",010,392,True,Ten02,392,0,0,0,1,True,False,,2c9ca93fa01c52092066944e0834ea26ceb29a565cf98457dd89482aa708073a
+LiveB,"010 혼합 시험, 효과 250은 새 전장에서 별도 비교",010,392,True,Ten02,0,14,14,5,0,True,True,-1373184476,a24942cca14852490a0a13ac14107f94de6b44092cb11ef0a93eb37ee5a421a1
+LoadPrior,"시험 무효, 절대 경로 중복으로 저장을 열지 못함",010,392,True,Ten04,0,0,0,0,0,True,True,,94b73348bb5e1caf13220036762061d86f073ac465bd2ed9be9e81456cd47bc3
+Seven,"직접 선행 7종과 본 모드 및 시험 모듈, 진입 중 종료",010,9,True,Ten04,383,0,0,0,1,True,False,,1e89c0e598cf132cb3b7da50c276e07ec4565332d50f71e926bff9f27c0dcd30
+Reduced,"선택 6종 제외, 스토리와 포털 사전 지정",010,386,True,Ten04,6,0,1,0,0,True,True,-1420974093,f53a9fd9cabea0e6ea7b9c2f4000188381da2e0839c4598954dfc402c2b6738b
+Saved09,"읽은 뒤 종료, 셸 객체 정리 경고",010,392,True,Ten06,0,0,0,0,1,True,False,,4f14e2caaeb19c2cf03a9c0f434c9c440f6e929cf2967cb40cc7c9021c80a2e7
+Edge,"010 경계, 표적 및 생성 시험",010,392,True,Ten06,0,15,15,5,0,True,True,1772887517,5621b5d95267e82d7cba9d16ddf081d56cf8b4745dfe158d74a0a301012de782
+Reopen09,009 전술 사본 불러오기와 재저장,010,392,True,Ten07,0,0,0,0,0,True,True,,596d7513b8c41facf960065b07b9de7dd99c8d05d915861278fa218dc65fa0d2
+Reopen10,재실행 뒤 새 사본 불러오기,010,392,True,Ten07,0,0,0,0,0,True,True,,4d7f149f0c4d9a6b46a2e37de42e5e808a8d2374ab74938cb8f23530d7b1eb29
+DromeOff,"드롬 계열만 제외, 포털 기본 선정 사용",010,391,True,Ten07,1,0,1,0,0,True,True,-2101110861,08fbb8e334964c74c7478f457330c206f216604efb44ba40ad3729f3263b49d4
+OnlySeven,"직접 선행 7종만 활성화, 진입 중 종료",010,7,False,,385,0,0,0,1,True,False,,149779261568382f24fbf5a4e860f1a55fc81c51e1d3ff8e71a59f76a5266748
+WithDependencies,"직접 선행과 5종 추가, 시작 화면, LWOTC 요구 항목 확인",010,13,True,,379,0,0,0,0,True,False,,3ef6b1a2a6dd40f09274ca9082e62e99ebf4ac0c31ec72951251570f658859c3
+ReleaseLaunch,"010 배포 기본값, 시험 모듈 없는 시작 화면",010,391,True,,1,0,0,0,0,True,False,,2d6a5d5b5df04b52d487ea86b82e36470e0fb40d52d3909a83343c5b428f6d45
+CleanCardAndGear,"010 새 전장, 사제와 뮤톤 시험",010,392,True,Ten09,0,14,14,8,0,True,True,-354177099,d0140341f373ee26d83b3a6f9c3b86e087fa4e5b4c790b5e30efc094ecb66363
+WithRequirements,"직접 선행과 6종 추가, 시작 시험",010,14,True,,378,0,0,0,0,True,False,,e33756e1b25683ac0a3f3473983e84cdb18162d8feec85a8fcba294245405b86
+PriestPath,"010 사제의 대체 능력 경로, 지정 분기와 자연 행동",010,392,True,Ten10,0,9,9,0,0,True,True,-1545349717,04bcc13fc9a7270371d8de5df1f893e5024f327aae8db19cbe9baf68358a59e6
+ReducedNative,"선택 6종 제외, 기본 병력 선정 재시험",010,386,True,Ten10,6,0,1,0,0,True,True,1327703283,a21801a0d32131e5c134adcf064d11376a11bbd4c1a6eef7839f84a9357e50e6

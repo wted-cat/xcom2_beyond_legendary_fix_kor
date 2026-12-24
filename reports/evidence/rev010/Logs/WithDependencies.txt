@@ -1,0 +1,11 @@
+Init: Version: 8917
+[0008.96] DevDlc: DLC CoarseTurnAudit not included in the ActiveMods list - NOT INSTALLED
+[0013.59] X2WOTCCommunityHighlander:   X2WOTCCommunityHighlander -- v1.32.1
+[0013.59] X2WOTCCommunityHighlander:   Core -- v1.32.1
+[0013.59] X2WOTCCommunityHighlander:   Engine -- v1.32.1
+[0013.59] X2WOTCCommunityHighlander:   XComGame -- v1.32.1
+[0013.59] X2WOTCCommunityHighlander:   DLC_2 -- v1.32.1 (27d477)
+[0020.90] Log: Bringing World XPACK_Shell_Intro.TheWorld up for play (0) at 2026.12.24-21.26.42
+[0025.52] X2WOTCCommunityHighlander: GetModDependencies Long War of the Chosen Add required WOTCRevertOverwatchRules
+[0098.00] Exit: Preparing to exit.
+[0103.47] Exit: Exiting.

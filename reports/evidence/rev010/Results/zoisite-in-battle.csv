@@ -1,0 +1,8 @@
+﻿기록,유닛,능력,표적,이전 원한,이후 원한,이전 체력,이후 체력,결과
+7817,ChosenAssassinM3,AssassinSlash_LW,2164,5.0000,5.0000,177,168,eHit_Success
+7830,ChosenAssassinM3,StandardShot,2150,5.0000,5.0000,175,162,eHit_Crit
+7846,ChosenSniperM3,TrackingShot_LW,2185,5.0000,5.0000,178,169,eHit_Success
+7855,ChosenSniperM3,ARFMLodestoneAdamite,2185,5.0000,5.0000,169,169,eHit_Success
+7902,ChosenSniperM3,HunterRifleShot,2150,5.0000,5.0000,162,150,eHit_Crit
+7908,ChosenSniperM3,ARFMLodestoneAdamite,2150,5.0000,5.0000,150,150,eHit_Success
+7992,ChosenWarlockM3,StandardShot,2150,5.0000,0.0000,150,128,eHit_Crit

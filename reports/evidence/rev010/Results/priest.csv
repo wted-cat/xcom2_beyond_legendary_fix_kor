@@ -1,0 +1,10 @@
+﻿순번,시나리오,사제,시작 분기,시간 이동 대기,적 턴 직전,후보,완료된 노드,행동과 표적,기록
+168,175,3797,TryStasis,0,AA_Success,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","TryStasis FAILURE,IsAbilityAvailable-Stasis FAILURE,NotLastEnemy INVALID,SelectTargetForStasis INVALID,IterateTargetsForStasis INVALID,EvaluateForStasis INVALID,HasValidTarget-Stasis INVALID,SelectAbility-Stasis INVALID",,
+169,179,3915,R8MoveThenStasis,0,AA_Success,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","R8MoveThenStasis SUCCESS,MoveDefensiveWithLoSIfFirstAbility SUCCESS,MoveDefensiveWithLoSIfFirstAbility FAILURE,R8MoveThenStasis SUCCESS","StandardMove->0,ARFMPYP_TimeShift->2234","787,788"
+170,180,3984,TryStasis,0,AA_Success,,"TryStasis FAILURE,IsAbilityAvailable-Stasis FAILURE",,
+171,181,4050,R8MoveThenStasis,0,AA_Success,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","R8MoveThenStasis SUCCESS,MoveDefensiveWithLoSIfFirstAbility SUCCESS,R8MoveThenStasis FAILURE,MoveDefensiveWithLoSIfFirstAbility FAILURE",StandardMove->0,1255
+172,175,4117,GenericAIRoot,0,AA_Success,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","PriestRedFirstActionSelector SUCCESS,DoIfFlankedMove SUCCESS",StandardShot->2150,1510
+173,178,4226,GenericAIRoot,5,AA_CoolingDown,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","PriestRedFirstActionSelector SUCCESS,DoIfFlankedMove SUCCESS","StandardMove->0,StandardShot->2164","1789,1790"
+174,175,4338,GenericAIRoot,0,AA_Success,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","PriestRedFirstActionSelector SUCCESS,DoIfFlankedMove SUCCESS",StandardShot->2150,2033
+175,178,4408,TryStasis,5,AA_CoolingDown,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","TryStasis FAILURE,IsAbilityAvailable-Stasis FAILURE",,
+176,179,4521,R8MoveThenStasis,0,AA_Success,"2213,2185,2164,2171,2178,2157,2192,2199,2206,2150,","R8MoveThenStasis SUCCESS,MoveDefensiveWithLoSIfFirstAbility SUCCESS,MoveDefensiveWithLoSIfFirstAbility FAILURE,R8MoveThenStasis SUCCESS","StandardMove->0,ARFMPYP_TimeShift->2150","2607,2608"

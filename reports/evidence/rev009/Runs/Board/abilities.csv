@@ -1,0 +1,5 @@
+﻿순번,배치,기록,회차,턴,진영,행동자,병종,능력,표적,추가 대상,전후 행동력,전후 위치,상태,판정
+90,291,5040,0,0,0,5992,AdvShieldBearerM3,ARFMPYP_ShieldbearerArmor,5992,,"0,0","13,8>13,8","False,False",eHit_Success
+90,291,5087,1,0,0,5992,AdvShieldBearerM3,ARFMPYP_ShieldbearerArmor,5992,,"0,0","12,7>12,7","False,False",eHit_Success
+91,292,5119,0,0,0,6109,AdvTurretM3,ARFMPYP_StationaryTyrants,6109,,"0,0","12,3>12,3","False,False",eHit_Success
+91,292,5143,1,0,0,6109,AdvTurretM3,ARFMPYP_StationaryTyrants,6109,,"0,0","12,3>12,3","False,False",eHit_Success

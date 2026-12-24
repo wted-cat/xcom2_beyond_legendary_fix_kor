@@ -1,0 +1,138 @@
+﻿실행,비교본,검증 모듈,순번,배치,계획 턴,종료 표식,지도 시드
+BasePass3,rev008,NineProbe01,100,280,1,True,-1005692155
+BasePass3,rev008,NineProbe01,101,281,1,True,-1005692155
+BasePass3,rev008,NineProbe01,102,282,1,True,-1005692155
+BasePass3,rev008,NineProbe01,103,283,1,True,-1005692155
+BasePass3,rev008,NineProbe01,104,284,1,True,-1005692155
+BasePass3,rev008,NineProbe01,105,285,1,True,-1005692155
+BasePass3,rev008,NineProbe01,106,286,1,True,-1005692155
+BasePass3,rev008,NineProbe01,107,287,1,True,-1005692155
+BasePass3,rev008,NineProbe01,108,288,1,True,-1005692155
+BasePass3,rev008,NineProbe01,109,289,1,True,-1005692155
+BasePass3,rev008,NineProbe01,110,290,1,True,-1005692155
+Base4,rev008,NineProbe01,93,250,1,True,1489206887
+Base4,rev008,NineProbe01,94,270,1,True,1489206887
+Base4,rev008,NineProbe01,95,271,1,True,1489206887
+Base4,rev008,NineProbe01,96,272,1,True,1489206887
+Base4,rev008,NineProbe01,97,273,1,True,1489206887
+Base4,rev008,NineProbe01,98,274,1,True,1489206887
+Base4,rev008,NineProbe01,99,275,1,True,1489206887
+Control,rev008,NineProbe02,94,270,1,True,395187608
+Control,rev008,NineProbe02,95,271,1,True,395187608
+Control,rev008,NineProbe02,96,272,1,True,395187608
+Control,rev008,NineProbe02,97,273,1,True,395187608
+Control,rev008,NineProbe02,98,274,1,True,395187608
+Control,rev008,NineProbe02,99,275,1,True,395187608
+Control,rev008,NineProbe02,100,280,1,True,395187608
+Control,rev008,NineProbe02,101,281,1,True,395187608
+Control,rev008,NineProbe02,102,282,1,True,395187608
+Control,rev008,NineProbe02,103,283,1,True,395187608
+Control,rev008,NineProbe02,104,284,1,True,395187608
+Control,rev008,NineProbe02,105,285,1,True,395187608
+Control,rev008,NineProbe02,106,286,1,True,395187608
+FieldA,rev009 A,NineProbe03,93,250,1,True,5295752
+FieldA,rev009 A,NineProbe03,94,270,1,True,5295752
+FieldA,rev009 A,NineProbe03,95,271,1,True,5295752
+FieldA,rev009 A,NineProbe03,96,272,1,True,5295752
+FieldA,rev009 A,NineProbe03,97,273,1,True,5295752
+FieldA,rev009 A,NineProbe03,98,274,1,True,5295752
+FieldA,rev009 A,NineProbe03,99,275,1,True,5295752
+FieldA,rev009 A,NineProbe03,100,280,1,True,5295752
+FieldA,rev009 A,NineProbe03,101,281,1,True,5295752
+FieldA,rev009 A,NineProbe03,102,282,1,True,5295752
+FieldA,rev009 A,NineProbe03,103,283,1,True,5295752
+FieldA,rev009 A,NineProbe03,104,284,1,True,5295752
+FieldA,rev009 A,NineProbe03,105,285,1,True,5295752
+FieldA,rev009 A,NineProbe03,106,286,1,True,5295752
+FieldA,rev009 A,NineProbe03,107,287,1,True,5295752
+FieldA,rev009 A,NineProbe03,108,288,1,True,5295752
+FieldA,rev009 A,NineProbe03,109,289,1,True,5295752
+FieldA,rev009 A,NineProbe03,110,290,1,True,5295752
+Matrix,rev009 A,NineProbe04,61,280,1,True,-142360286
+Matrix,rev009 A,NineProbe04,62,281,1,True,-142360286
+Matrix,rev009 A,NineProbe04,63,282,1,True,-142360286
+Matrix,rev009 A,NineProbe04,64,283,1,True,-142360286
+Matrix,rev009 A,NineProbe04,65,284,1,True,-142360286
+Matrix,rev009 A,NineProbe04,66,285,1,True,-142360286
+Matrix,rev009 A,NineProbe04,67,286,1,True,-142360286
+Matrix,rev009 A,NineProbe04,68,287,1,True,-142360286
+Matrix,rev009 A,NineProbe04,69,288,1,True,-142360286
+Matrix,rev009 A,NineProbe04,70,289,1,True,-142360286
+Matrix,rev009 A,NineProbe04,71,290,1,True,-142360286
+Matrix,rev009 A,NineProbe04,72,281,1,True,-142360286
+Matrix,rev009 A,NineProbe04,73,285,1,True,-142360286
+Matrix,rev009 A,NineProbe04,74,190,1,True,-142360286
+Matrix,rev009 A,NineProbe04,75,200,1,True,-142360286
+Matrix,rev009 A,NineProbe04,76,210,1,False,-142360286
+Focus,rev009 B,NineProbe05,93,250,1,True,496341786
+Focus,rev009 B,NineProbe05,94,270,1,True,496341786
+Focus,rev009 B,NineProbe05,95,271,1,True,496341786
+Focus,rev009 B,NineProbe05,96,272,1,True,496341786
+Focus,rev009 B,NineProbe05,97,273,1,True,496341786
+Focus,rev009 B,NineProbe05,98,274,1,True,496341786
+Focus,rev009 B,NineProbe05,99,275,1,True,496341786
+Focus,rev009 B,NineProbe05,100,280,1,True,496341786
+Focus,rev009 B,NineProbe05,101,281,1,True,496341786
+Focus,rev009 B,NineProbe05,102,282,1,True,496341786
+Focus,rev009 B,NineProbe05,103,283,1,True,496341786
+Focus,rev009 B,NineProbe05,104,284,1,True,496341786
+Focus,rev009 B,NineProbe05,105,285,1,True,496341786
+Focus,rev009 B,NineProbe05,106,286,1,True,496341786
+Focus,rev009 B,NineProbe05,107,287,1,True,496341786
+Focus,rev009 B,NineProbe05,108,288,1,True,496341786
+Focus,rev009 B,NineProbe05,109,289,1,True,496341786
+Focus,rev009 B,NineProbe05,110,290,1,True,496341786
+Focus,rev009 B,NineProbe05,111,80,1,True,496341786
+Focus,rev009 B,NineProbe05,112,81,1,True,496341786
+Focus,rev009 B,NineProbe05,113,82,1,True,496341786
+Focus,rev009 B,NineProbe05,114,83,1,True,496341786
+Focus,rev009 B,NineProbe05,115,84,1,True,496341786
+Focus,rev009 B,NineProbe05,116,85,1,True,496341786
+Focus,rev009 B,NineProbe05,117,175,1,True,496341786
+Focus,rev009 B,NineProbe05,118,176,1,True,496341786
+Focus,rev009 B,NineProbe05,119,177,1,True,496341786
+Focus,rev009 B,NineProbe05,120,178,1,True,496341786
+Focus,rev009 B,NineProbe05,121,185,1,True,496341786
+Focus,rev009 B,NineProbe05,122,263,1,True,496341786
+Focus,rev009 B,NineProbe05,123,264,1,True,496341786
+Focus,rev009 B,NineProbe05,124,265,1,True,496341786
+MatrixTail,rev009 B,NineProbe07,76,210,1,True,-444528130
+MatrixTail,rev009 B,NineProbe07,77,211,1,True,-444528130
+MatrixTail,rev009 B,NineProbe07,78,212,1,False,-444528130
+History,rev009 B,NineProbe03,68,261,1,True,1823816286
+History,rev009 B,NineProbe03,69,262,1,True,1823816286
+History,rev009 B,NineProbe03,70,250,1,True,1823816286
+History,rev009 B,NineProbe03,71,253,1,True,1823816286
+History,rev009 B,NineProbe03,72,251,1,True,1823816286
+History,rev009 B,NineProbe03,73,252,1,True,1823816286
+History,rev009 B,NineProbe03,74,190,1,True,1823816286
+History,rev009 B,NineProbe03,75,200,1,True,1823816286
+LastPoint,rev009 B,NineProbe08,111,80,1,True,-13267604
+LastPoint,rev009 B,NineProbe08,112,81,1,True,-13267604
+Blood,rev009 B,NineProbe08,-,31,단독,True,-1967795501
+Shrine,rev009 B,NineProbe08,-,16,단독,False,-1992771267
+EarlierGhost,rev008,NineProbe08,94,270,1,True,-1867959671
+EarlierGhost,rev008,NineProbe08,95,271,1,True,-1867959671
+EarlierGhost,rev008,NineProbe08,96,272,1,True,-1867959671
+EarlierGhost,rev008,NineProbe08,97,273,1,True,-1867959671
+EarlierGhost,rev008,NineProbe08,98,274,1,True,-1867959671
+EarlierGhost,rev008,NineProbe08,99,275,1,True,-1867959671
+Board,rev009 B,NineProbe09,88,255,1,True,1100779977
+Board,rev009 B,NineProbe09,89,256,1,True,1100779977
+Board,rev009 B,NineProbe09,90,291,1,True,1100779977
+Board,rev009 B,NineProbe09,91,292,1,True,1100779977
+Board,rev009 B,NineProbe09,92,293,1,True,1100779977
+RosterA,rev009 B,NineProbe09,76,210,1,True,1955914
+RosterA,rev009 B,NineProbe09,77,211,1,True,1955914
+RosterA,rev009 B,NineProbe09,78,212,1,True,1955914
+RosterA,rev009 B,NineProbe09,79,213,1,True,1955914
+RosterB,rev009 B,NineProbe09,80,214,1,True,-1385641311
+RosterB,rev009 B,NineProbe09,81,215,1,True,-1385641311
+RosterB,rev009 B,NineProbe09,82,216,1,True,-1385641311
+RosterB,rev009 B,NineProbe09,83,217,1,True,-1385641311
+RosterB,rev009 B,NineProbe09,84,218,1,True,-1385641311
+RosterB,rev009 B,NineProbe09,85,219,1,True,-1385641311
+RosterB,rev009 B,NineProbe09,86,254,1,True,-1385641311
+RosterB,rev009 B,NineProbe09,87,260,1,True,-1385641311
+ShrineRepeat,rev009 B,NineProbe10,-,16,단독,True,-739172653
+ShrineLastAction,rev009 B,NineProbe12,-,18,단독,True,-545935168

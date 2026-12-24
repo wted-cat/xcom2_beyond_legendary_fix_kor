@@ -1,0 +1,13 @@
+﻿배치,시점,대상,장비 상태,기본 수류탄에만 3개 추가
+281,first,AdvCaptainM3,"AdventCaptainMk3Grenade:4,",True
+281,repeat,AdvCaptainM3,"AdventCaptainMk3Grenade:4,",True
+282,first,AdvCaptainM3,"AdventCaptainMk3Grenade:4,",True
+282,repeat,AdvCaptainM3,"AdventCaptainMk3Grenade:4,",True
+283,first,AdvTrooperM3,"AdventTrooperMk3Grenade:4,NanofiberVest:-1,AlienGrenade:1,",True
+283,repeat,AdvTrooperM3,"AdventTrooperMk3Grenade:4,NanofiberVest:-1,AlienGrenade:1,",True
+284,first,AdvTrooperM3,"AdventTrooperMk3Grenade:4,NanofiberVest:-1,AlienGrenade:1,",True
+284,repeat,AdvTrooperM3,"AdventTrooperMk3Grenade:4,NanofiberVest:-1,AlienGrenade:1,",True
+285,first,Muton,"MutonGrenade:4,",True
+285,repeat,Muton,"MutonGrenade:4,",True
+286,first,Muton,"MutonGrenade:4,",True
+286,repeat,Muton,"MutonGrenade:4,",True

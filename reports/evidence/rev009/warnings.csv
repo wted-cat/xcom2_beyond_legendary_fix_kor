@@ -1,0 +1,111 @@
+﻿실행,원시 로그 행,발췌
+Before,96,[0003.06] Log: Crash Detected: 
+BeforePass,88,[0001.69] Log: Crash Detected: 
+Base2,3304,[0018.64] Log: Crash Detected: 
+BasePass2,3267,[0012.88] Log: Crash Detected: 
+Base3,35235,[0191.90] Log: Crash Detected: 
+Control,112984,[0178.03] ScriptLog: R6|VISCLEAR|270|1|60|543|546
+FieldA,115229,[0324.85] ScriptLog: R6|VISCLEAR|274|1|60|2246|2246
+Matrix,65342,[0273.13] ScriptLog: R6|VISCLEAR|190|1|120|16564|16575
+Matrix,65376,[0279.07] ScriptLog: R6|VISCLEAR|190|1|180|16575|16593
+Matrix,65469,[0294.06] ScriptLog: R6|VISCLEAR|190|1|240|16606|16610
+Matrix,65535,[0309.12] ScriptLog: R6|VISCLEAR|190|1|300|16622|16623
+Matrix,65577,[0324.11] ScriptLog: R6|VISCLEAR|190|1|360|16633|16634
+Matrix,65733,[0339.10] ScriptLog: R6|VISCLEAR|190|1|420|16690|16691
+Matrix,65761,[0354.14] ScriptLog: R6|VISCLEAR|190|1|480|16691|16705
+Matrix,77664,[0462.65] Warning: Redscreen: ***Game State Created but Never Added to History***
+Matrix,77678,[0462.65] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+Matrix,77825,[0463.01] Warning: Redscreen: ***Game State Created but Never Added to History***
+Matrix,77839,[0463.01] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+Matrix,77870,[0463.03] Warning: Redscreen: ***Game State Created but Never Added to History***
+Matrix,77884,[0463.03] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+Matrix,81849,[0471.53] Log: Crash Detected: 
+Focus,116052,[0302.64] ScriptLog: R6|VISCLEAR|275|1|60|2695|2695
+Focus,118653,[0398.54] ScriptLog: R6|VISCLEAR|80|1|60|7407|7407
+Focus,118955,[0413.77] ScriptLog: R6|VISCLEAR|80|1|120|7665|7665
+Focus,119669,[0456.88] ScriptLog: R6|VISCLEAR|81|1|60|8248|8248
+Focus,119961,[0472.18] ScriptLog: R6|VISCLEAR|81|1|120|8497|8497
+Focus,121923,[0564.53] ScriptLog: R6|VISCLEAR|83|1|120|10051|10051
+Focus,122940,[0612.76] ScriptLog: R6|VISCLEAR|84|1|120|10822|10822
+Focus,123968,[0660.68] ScriptLog: R6|VISCLEAR|85|1|120|11582|11582
+Focus,124186,[0676.11] ScriptLog: R6|VISCLEAR|85|1|180|11764|11764
+Focus,124686,[0697.55] ScriptLog: R6|VISCLEAR|175|1|60|12103|12103
+Focus,125249,[0728.32] ScriptLog: R6|VISCLEAR|175|1|180|12580|12580
+Focus,126094,[0767.09] ScriptLog: R6|VISCLEAR|176|1|120|13173|13173
+Focus,127119,[0818.92] ScriptLog: R6|VISCLEAR|177|1|120|13928|13928
+Focus,127988,[0869.10] ScriptLog: R6|VISCLEAR|178|1|60|14552|14552
+Focus,128265,[0884.55] ScriptLog: R6|VISCLEAR|178|1|120|14789|14789
+Focus,128517,[0900.11] ScriptLog: R6|VISCLEAR|178|1|180|15011|15011
+Focus,129604,[0962.93] ScriptLog: R6|VISCLEAR|185|1|180|15819|15819
+Focus,130204,[0995.23] ScriptLog: R6|VISCLEAR|263|1|60|16195|16195
+Focus,131499,[1070.31] ScriptLog: R6|VISCLEAR|264|1|60|17043|17043
+Focus,132920,[1162.25] ScriptLog: R6|VISCLEAR|265|1|120|18128|18128
+MatrixTail,55042,[0159.53] ScriptLog: R6|VISCLEAR|210|1|60|1741|1741
+MatrixTail,55279,[0159.66] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,55293,[0159.66] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,55438,[0159.77] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,55452,[0159.77] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,55483,[0159.79] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,55497,[0159.79] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,64943,[0170.66] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,64957,[0170.66] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,65082,[0170.74] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,65096,[0170.74] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,65124,[0170.75] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,65138,[0170.75] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,66053,[0171.42] ScriptLog: R6|VISCLEAR|211|1|60|3884|3899
+MatrixTail,70913,[0206.62] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,70927,[0206.62] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,71051,[0206.76] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,71065,[0206.76] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,71093,[0206.77] Warning: Redscreen: ***Game State Created but Never Added to History***
+MatrixTail,71107,[0206.77] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+MatrixTail,74536,[0215.39] Log: Crash Detected: 
+History,55579,[0206.03] ScriptLog: R6|VISCLEAR|253|1|60|2359|2359
+History,56409,[0256.96] ScriptLog: R6|VISCLEAR|251|1|60|2900|2903
+History,57400,[0336.97] ScriptLog: R6|VISCLEAR|252|1|60|3572|3572
+History,57452,[0344.68] Warning: Redscreen: ***Game State Created but Never Added to History***
+History,57461,[0344.68] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+History,66816,[0427.97] ScriptLog: R6|VISCLEAR|190|1|120|19944|19946
+History,66969,[0431.49] Warning: Redscreen: ***Game State Created but Never Added to History***
+History,66978,[0431.49] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+History,67055,[0443.03] ScriptLog: R6|VISCLEAR|190|1|180|20039|20040
+Blood,54051,[0216.62] ScriptLog: R6|VISCLEAR|31|1|60|590|590
+Blood,54069,[0231.62] ScriptLog: R6|VISCLEAR|31|1|120|590|590
+Blood,54169,[0260.26] ScriptLog: R6|VISCLEAR|31|1|180|591|591
+Blood,54715,[0380.97] ScriptLog: R6|VISCLEAR|31|3|300|1143|1143
+Shrine,54788,[0205.87] ScriptLog: R6|VISCLEAR|16|1|60|748|748
+Shrine,54797,[0220.86] ScriptLog: R6|VISCLEAR|16|1|120|748|748
+Shrine,54831,[0238.59] ScriptLog: R6|VISCLEAR|16|1|180|749|749
+Shrine,54865,[0298.58] ScriptLog: R6|VISCLEAR|16|1|240|750|750
+Shrine,54897,[0358.60] ScriptLog: R6|VISCLEAR|16|1|300|751|751
+Shrine,54929,[0418.58] ScriptLog: R6|VISCLEAR|16|1|360|752|752
+EarlierGhost,113051,[0202.32] ScriptLog: R6|VISCLEAR|270|1|60|560|560
+RosterA,112551,[0185.05] ScriptLog: R6|VISCLEAR|210|1|60|1438|1444
+RosterA,117955,[0189.73] ScriptLog: R6|VISCLEAR|210|1|120|2156|2156
+RosterA,121402,[0193.51] ScriptLog: R6|VISCLEAR|210|1|180|3150|3150
+ShrineRepeat,55528,[0201.43] ScriptLog: R6|VISCLEAR|16|1|60|657|657
+ShrineRepeat,55537,[0216.43] ScriptLog: R6|VISCLEAR|16|1|120|657|657
+ShrineRepeat,56103,[0271.63] ScriptLog: R6|VISCLEAR|16|2|180|903|903
+ShrineRepeat,56273,[0362.25] Warning: Redscreen: ***Game State Created but Never Added to History***
+ShrineRepeat,56282,[0362.25] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+ShrineRepeat,56418,[0391.77] ScriptLog: R6|VISCLEAR|16|3|300|1144|1144
+ShrineRepeat,56446,[0451.78] ScriptLog: R6|VISCLEAR|16|3|360|1144|1144
+ShrineRepeat,56609,[0493.33] Warning: Redscreen: ***Game State Created but Never Added to History***
+ShrineRepeat,56618,[0493.33] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+ShrineRepeat,56722,[0512.22] ScriptLog: R6|VISCLEAR|16|4|420|1465|1465
+ShrineRepeat,56751,[0572.22] ScriptLog: R6|VISCLEAR|16|4|480|1466|1466
+ShrineRepeat,56782,[0632.22] ScriptLog: R6|VISCLEAR|16|4|540|1467|1467
+ShrineRepeat,56931,[0667.91] Warning: Redscreen: ***Game State Created but Never Added to History***
+ShrineRepeat,56940,[0667.91] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+ShrineRepeat,57043,[0692.56] ScriptLog: R6|VISCLEAR|16|5|600|1782|1782
+ShrineRepeat,57074,[0752.58] ScriptLog: R6|VISCLEAR|16|5|660|1783|1783
+ShrineRepeat,57250,[0843.25] Warning: Redscreen: ***Game State Created but Never Added to History***
+ShrineRepeat,57259,[0843.25] Warning: Redscreen: ***Game State Added to History Without Known Creation***
+ShrineLastAction,54423,[0203.24] ScriptLog: R6|VISCLEAR|18|1|60|1104|1104
+ShrineLastAction,54433,[0218.25] ScriptLog: R6|VISCLEAR|18|1|120|1104|1104
+ShrineLastAction,54451,[0233.24] ScriptLog: R6|VISCLEAR|18|1|180|1105|1105
+ShrineLastAction,54501,[0274.54] ScriptLog: R6|VISCLEAR|18|1|240|1106|1106
+ShrineLastAction,55618,[0335.19] ScriptLog: R6|VISCLEAR|18|2|300|1442|1442
+ShrineLastAction,55652,[0395.18] ScriptLog: R6|VISCLEAR|18|2|360|1443|1443
+ShrineLastAction,55829,[0455.19] ScriptLog: R6|VISCLEAR|18|2|420|1606|1606

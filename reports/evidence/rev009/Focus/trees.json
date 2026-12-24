@@ -1,0 +1,143 @@
+{
+ "final": 6106,
+ "duplicate": [],
+ "abilities": 6285,
+ "chars_with_mod_ids": 820,
+ "declared": {
+  "patch": 194,
+  "dark": 204,
+  "py": 8,
+  "coarse": 32
+ },
+ "inactive_or_replaced": {
+  "patch": [],
+  "dark": [
+   "affectedbyeffect-squadsight",
+   "ahwde_bloodtidereaction",
+   "findmultitargetdestination-ahwdeathblossomprofile",
+   "setpreselectedability-tpychosengroundpound",
+   "sssetpreselectedability-tpychosengroundpound"
+  ],
+  "py": [],
+  "coarse": []
+ },
+ "checks": {
+  "patch": {
+   "seeds": 194,
+   "unique": 2260,
+   "unresolved_edges": [],
+   "cycles": [],
+   "synthetic_scores": 48,
+   "pyp_abilities_missing": []
+  },
+  "dark": {
+   "seeds": 199,
+   "unique": 1487,
+   "unresolved_edges": [],
+   "cycles": [],
+   "synthetic_scores": 43,
+   "pyp_abilities_missing": []
+  },
+  "py": {
+   "seeds": 8,
+   "unique": 8,
+   "unresolved_edges": [],
+   "cycles": [],
+   "synthetic_scores": 0,
+   "pyp_abilities_missing": []
+  },
+  "coarse": {
+   "seeds": 32,
+   "unique": 1260,
+   "unresolved_edges": [],
+   "cycles": [],
+   "synthetic_scores": 44,
+   "pyp_abilities_missing": []
+  },
+  "combined": {
+   "seeds": 367,
+   "unique": 2529,
+   "unresolved_edges": [],
+   "cycles": [],
+   "synthetic_scores": 48,
+   "pyp_abilities_missing": []
+  }
+ },
+ "changed_vs_control": {
+  "coarsetryghostsignal": {
+   "before": null,
+   "after": [
+    "CoarseTryGhostSignal",
+    "Sequence",
+    [
+     "isabilityavailable-arfmpyp_ghostsignal",
+     "settargetstack-arfmpyp_ghostsignal",
+     "genericselecttargetrandomly",
+     "hasvalidtarget-arfmpyp_ghostsignal",
+     "selectability-arfmpyp_ghostsignal"
+    ]
+   ]
+  },
+  "coarsevisiblespectreselector": {
+   "before": null,
+   "after": [
+    "CoarseVisibleSpectreSelector",
+    "Selector",
+    [
+     "coarsetryghostsignal",
+     "spectrevisibleselector"
+    ]
+   ]
+  },
+  "hasvalidtarget-arfmpyp_ghostsignal": {
+   "before": null,
+   "after": [
+    "HasValidTarget-ARFMPYP_GhostSignal",
+    "Condition",
+    []
+   ]
+  },
+  "isabilityavailable-arfmpyp_ghostsignal": {
+   "before": null,
+   "after": [
+    "IsAbilityAvailable-ARFMPYP_GhostSignal",
+    "Condition",
+    []
+   ]
+  },
+  "selectability-arfmpyp_ghostsignal": {
+   "before": null,
+   "after": [
+    "SelectAbility-ARFMPYP_GhostSignal",
+    "Action",
+    []
+   ]
+  },
+  "settargetstack-arfmpyp_ghostsignal": {
+   "before": null,
+   "after": [
+    "SetTargetStack-ARFMPYP_GhostSignal",
+    "Action",
+    []
+   ]
+  },
+  "visiblespectrebranch": {
+   "before": [
+    "VisibleSpectreBranch",
+    "Sequence",
+    [
+     "notaffectedbyvanish",
+     "spectrevisibleselector"
+    ]
+   ],
+   "after": [
+    "VisibleSpectreBranch",
+    "Sequence",
+    [
+     "notaffectedbyvanish",
+     "coarsevisiblespectreselector"
+    ]
+   ]
+  }
+ }
+}
