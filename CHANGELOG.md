@@ -1,6 +1,16 @@
-# rev001–rev010 변경 이력
+# rev001–rev011 변경 이력
 
 **LWOTC Coarse - Enemy AI and Encounters**의 버전별 게임 동작과 검증 범위를 정리했습니다. 각 보고서에서 재현 조건과 실제 기록을 확인할 수 있습니다. [설치 안내](README.md)
+
+## rev011 — 제단의 충전과 시전, 적의 특수 공격과 암흑 이벤트 복구
+
+- **제단**이 일반 임무에서 순간이동과 강화를 쓸 수 없을 때 이동만 반복하던 문제를 고쳤습니다. 이동 후 행동력이 두 개 남고 공격 후보가 있으면 충전을 시도합니다. 보복 임무에서도 이동 뒤 조건이 맞으면 기존 50% 확률로 ‘새벽 파괴자의 의식’을 시도합니다.
+- **정화자**의 기본 AI가 지옥폭풍 로켓을 사용합니다. **바이퍼**는 화상으로 일반 사격이 막히면 ‘얼어붙은 심장’의 전용 사격을 시도합니다. 선택 모드 `ARFMAbandoned`의 **드라우그**는 압박 사격의 부채꼴 안에서 명중한 대상에게 무기 피해를 줍니다.
+- **위태로운 갈망**을 켜고 전략 저장을 불러올 때, 원본이 검사하는 암흑 이벤트 25종 중 누락된 이벤트를 올바른 종류로 복구합니다. 기존 선택을 다시 적용하거나 이벤트를 강제로 활성화하지 않습니다.
+
+Coarse Edition에서 위태로운 갈망을 켠 전설 난이도로 부분 검증했습니다. 로스트가 없고 XCOM 병사가 한 명 또는 두 명뿐인 일반 임무에서도 제단이 첫 적 턴에 충전하고 다음 적 턴에 의식을 썼습니다. `rev010` 전술 저장 사본의 불러오기와 재저장을 확인했습니다. 암흑 이벤트 복구는 게임 안에서 해당 함수를 직접 호출해 확인했고 장기 캠페인 진행은 미확인입니다.
+
+[rev011 단독 변경 이력](rev011/CHANGELOG.md) / [수정 및 검증 보고서](reports/ModReport_CoarseEnemyAIAndEncounters_rev011.md) / [설치 ZIP](rev011/AI_Encounter_Fixes_rev011.zip)
 
 ## rev010 — 능력치 대결, 공격 후 효과와 스토리 병력
 
@@ -108,6 +118,7 @@ Coarse Edition에서 위태로운 갈망을 켠 전설 난이도로 부분 검�
 | rev008 | 63 | 10 | 4 | 0 | 441,057 | `ae9c8de89d67142c530c29eb0bf7cd855e5f398e5b1a74fc71083ede6935c454` |
 | rev009 | 66 | 3 | 5 | 0 | 465,076 | `fa4ed805491134d996c482a9c1252c992d8d5dd430ef1bcd436b0c86863c265e` |
 | rev010 | 67 | 1 | 10 | 0 | 490,249 | `37cfd5e1004b8712bf22143c07ef67c232c16b1f15d8d973abcdf271ff47347e` |
+| rev011 | 67 | 0 | 5 | 0 | 500,123 | `31e3a913b014b205d669de55cf53135bb785083b158838d10143f0336f04f453` |
 
 <details>
 <summary>rev001의 추가·수정 파일 16개</summary>
@@ -306,5 +317,20 @@ Coarse Edition에서 위태로운 갈망을 켠 전설 난이도로 부분 검�
 | 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseSlipperyStalkers.uc` |
 | 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseZoisite.uc` |
 | 추가 | `Src/CoarseEnemyAIAndEncounters/Classes/X2Effect_CoarseIceCold.uc` |
+
+</details>
+
+<details>
+<summary>rev011에서 수정한 파일 5개</summary>
+
+[설치 ZIP](rev011/AI_Encounter_Fixes_rev011.zip)의 `CoarseEnemyAIAndEncounters/`를 기준으로 한 경로입니다. [검증 자료](reports/evidence/rev011/EnemyTurnsAndChoices_rev011.zip)의 `Results/manifest.csv`에 전체 파일의 SHA-256을, `Results/source.diff`에 설정과 소스의 변경 내용을 담았습니다.
+
+| 구분 | 버전 내 파일 |
+|---|---|
+| 수정 | `Config/XComAI.ini` |
+| 수정 | `Script/CoarseEnemyAIAndEncounters.u` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningPowers.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/CoarseYearningStrategy.uc` |
+| 수정 | `Src/CoarseEnemyAIAndEncounters/Classes/X2DLCInfo_CoarsePortalCapture.uc` |
 
 </details>
